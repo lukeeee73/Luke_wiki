@@ -1,7 +1,7 @@
 ---
 title: "AVAV - AeroVironment, Inc. — Routine News Log"
 created: 2026-06-28
-updated: 2026-11-22
+updated: 2026-11-29
 domain: finance
 type: claim
 weight: reference
@@ -47,6 +47,33 @@ sources: []
 
 ## 일자별 기록 (역순)
 <!-- DAILY_START -->
+### 2026-11-29 (일) — 신호등: ⚪ 잔잔함 (-0.03)
+
+**세 줄 요약**
+1. Mizuho가 에어로바이런먼트에 매수(Outperform) 의견으로 신규 커버리지를 시작했다.
+2. 그런데도 주가는 52주 신저가를 다시 썼다.
+3. 12월 8일 실적 발표가 다음 분수령으로, 지난주 호재(중동 레이저 수출)에도 꺾이지 않는 약세를 지켜봐야 한다.
+
+**뉴스 브리핑**
+
+**① Mizuho, 에어로바이런먼트 신규 커버리지 개시(Outperform)** 🟢
+- **무슨 일**: Mizuho가 에어로바이런먼트에 Outperform 등급으로 신규 커버리지를 시작했다.
+- **왜 중요**: 대형 증권사의 새로운 긍정적 평가는 투자자 관심을 환기시키는 요인이다.
+- **주가에 의미**: 긍정적이나, 아래 ②에서 보듯 즉각적 주가 반영은 없었다.
+- 출처: [The Lincolnian Online (MarketBeat 종합)](https://www.thelincolnianonline.com/2026/11/27/aerovironment-nasdaqavav-research-coverage-started-at-mizuho.html) · 2026-11-27
+
+**② 에어로바이런먼트, 52주 신저가 재경신** 🔴
+- **무슨 일**: 지난주 4억달러 넘는 중동向 레이저 수출계약 발표에도 주가가 52주 신저가를 다시 썼다.
+- **왜 중요**: 개별 호재보다 국방예산 의존도·밸류에이션에 대한 시장의 우려가 더 크게 작용하고 있다는 뜻이다.
+- **주가에 의미**: 부정적이다.
+- 출처: [The Daily Political](https://www.dailypolitical.com/2026/11/25/aerovironment-nasdaqavav-reaches-new-1-year-low-whats-next.html) · 2026-11-25
+
+**경쟁 구도 한눈에**
+- 크라토스도 같은 주 Mizuho 커버리지를 받았지만 주가는 오히려 반등했다 → SMID 방산주에 대한 애널리스트 관심은 공유되지만, 에어로바이런먼트는 크라토스와 달리 약세를 벗어나지 못하는 차별화가 나타났다.
+
+**앞으로 지켜볼 것**
+- [ ] 12/8 Q2/FY2027 실적 발표 — 확인할 것: 밸류에이션 우려 해소 여부와 52주 신저가 흐름의 반전 여부
+
 ### 2026-11-22 (일) — 신호등: ⚪ 잔잔함 (-0.02)
 
 **세 줄 요약**

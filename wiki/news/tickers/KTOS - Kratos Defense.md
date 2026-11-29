@@ -1,7 +1,7 @@
 ---
 title: "KTOS - Kratos Defense & Security — Routine News Log"
 created: 2026-06-28
-updated: 2026-11-22
+updated: 2026-11-29
 domain: finance
 type: claim
 weight: reference
@@ -45,6 +45,39 @@ sources: []
 
 ## 일자별 기록 (역순)
 <!-- DAILY_START -->
+### 2026-11-29 (일) — 신호등: ⚪ 잔잔함 (+0.03)
+
+**세 줄 요약**
+1. Mizuho가 크라토스에 매수 커버리지를 새로 개시하며 주가가 반등했다.
+2. 반면 Zacks Research는 투자의견을 Strong Buy에서 Hold로 낮췄다.
+3. 지난주 발표된 태국 위성 계약도 재조명되며 엇갈린 평가 속에서도 주가는 한 주간 회복세를 보였다.
+
+**뉴스 브리핑**
+
+**① Mizuho, 크라토스 신규 커버리지 개시(Outperform, 목표가 49달러)** 🟢
+- **무슨 일**: Mizuho가 크라토스에 Outperform 등급과 목표가 49달러로 신규 커버리지를 시작했다.
+- **왜 중요**: 새로운 긍정적 평가가 더해지며 투자자 관심을 환기시켰다.
+- **주가에 의미**: 긍정적이다.
+- 출처: [Defense World](https://www.defenseworld.net/2026/11/25/kratos-defense-security-solutions-nasdaqktos-now-covered-by-mizuho.html) · 2026-11-25
+
+**② Zacks Research, 크라토스 투자의견 Strong Buy에서 Hold로 하향** 🔴
+- **무슨 일**: Zacks Research가 크라토스 투자의견을 Strong Buy에서 Hold로 낮췄다.
+- **왜 중요**: 11/5 실적 발표 당시 제시된 2027년 가이던스가 시장 기대에 못 미친다는 평가가 이어지고 있음을 보여준다.
+- **주가에 의미**: 부정적이다.
+- 출처: [Defense World](https://www.defenseworld.net/2026/11/26/kratos-defense-security-solutions-nasdaqktos-cut-to-hold-at-zacks-research.html) · 2026-11-26
+
+**③ 크라토스, 태국 THAICOM 10 계약 재조명에 주가 상승** 🟢
+- **무슨 일**: 지난 11/11 발표된 태국 위성사업자 THAICOM 10 게이트웨이 계약과 최근 호실적이 재조명되며 주가가 올랐다.
+- **왜 중요**: 기존 호재가 뒤늦게 반영되며 지난주 급락분을 일부 되돌리는 효과를 냈다.
+- **주가에 의미**: 긍정적이다.
+- 출처: [Benzinga](https://www.benzinga.com/markets/mid-cap/26/11/63046831/kratos-defense-rises-on-thaicom-10-contract-with-recent-earnings-in-focus) · 2026-11-27
+
+**경쟁 구도 한눈에**
+- 에어로바이런먼트도 같은 주 Mizuho 커버리지를 받았으나 52주 신저가를 재경신 → SMID 방산주에 대한 애널리스트 관심은 공유되지만, 크라토스는 주가 반등에 성공한 반면 에어로바이런먼트는 약세가 이어지는 차별화가 나타났다.
+
+**앞으로 지켜볼 것**
+- [ ] 12/31까지 — 확인할 것: 2027년 가이던스에 대한 시장 평가가 개선되는지, 최근 주가 급락이 과매도 반응인지 추가 악화의 전조인지
+
 ### 2026-11-22 (일) — 신호등: 🟢 순풍 (+0.08)
 
 **세 줄 요약**
