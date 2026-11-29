@@ -1,7 +1,7 @@
 ---
 title: "Watchlist News Dashboard"
 created: 2026-05-16
-updated: 2026-11-28
+updated: 2026-11-29
 domain: finance
 type: index
 weight: reference
@@ -181,35 +181,35 @@ sources: []
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [WMT](tickers/WMT - Walmart Inc.md) | 2026-11-22 | 🟢🟢 +0.32 | 월마트는 3분기 매출·이익이 예상을 넘었고 연간 전망을 올해 3번째로 상향했다 | 4 |
-| [COST](tickers/COST - Costco Wholesale.md) | 2026-11-22 | 🟢🟢 +0.26 | 코스트코는 10월 매출이 견조하게 늘고 대규모 특별배당·자사주 매입을 발표했다 | 4 |
-| [KO](tickers/KO - The Coca-Cola Company.md) | 2026-11-22 | 🟢 +0.05 | 코카콜라는 자체 뉴스는 조용했지만 경쟁사 부진 속 상대적 안정감이 부각됐다 | 1 |
-| [PEP](tickers/PEP - PepsiCo.md) | 2026-11-22 | 🔴🔴 -0.23 | 펩시코는 북미 추가 감원과 투자의견 하향이 겹치며 부진이 이어졌다 | 1 |
-| [PG](tickers/PG - Procter and Gamble.md) | 2026-11-22 | 🔴 -0.05 | P&G는 투자자의 날에서 대규모 인력감축 계획을 내놨고 주가는 소폭 하락했다 | 2 |
-| [MO](tickers/MO - Altria Group.md) | 2026-11-22 | ⚪ -0.01 | 알트리아 CEO는 FDA 규제 때문에 니코틴 파우치 성장이 더뎌지고 있다고 언급했다 | 1 |
-| [MCD](tickers/MCD - McDonalds Corporation.md) | 2026-11-22 | 🟢 +0.09 | 맥도날드는 3분기 이익이 예상보다 잘 나왔지만 매출은 소폭 못 미쳤고 우버와 배달 제휴를 넓혔다 | 0 |
-| [HD](tickers/HD - The Home Depot.md) | 2026-11-22 | 🟢 +0.13 | 홈디포는 3분기 실적이 예상을 넘었지만 마진 전망은 낮췄고 CFO가 신임 CEO로 승진했다 | 1 |
-| [NKE](tickers/NKE - NIKE Inc.md) | 2026-11-22 | 🔴🔴 -0.21 | 나이키는 매출이 2028년까지 계속 줄어들 것이라는 전망에 주가가 급락했다 | 3 |
-| [SBUX](tickers/SBUX - Starbucks Corporation.md) | 2026-11-22 | 🟢 +0.15 | 스타벅스는 홀리데이 메뉴와 레드컵데이 효과로 미국 매장 역대 최대 매출일을 기록했다 | 2 |
+| [WMT](tickers/WMT - Walmart Inc.md) | 2026-11-29 | ⚪ +0.03 | 월마트는 이번 주 자체 뉴스가 없었지만 블랙프라이데이 전자제품 수요 호조라는 섹터 훈풍이 확인됐다 | 4 |
+| [COST](tickers/COST - Costco Wholesale.md) | 2026-11-29 | ⚪ +0.02 | 코스트코도 이번 주는 조용했지만 블랙프라이데이 전자제품 수요 호조라는 섹터 훈풍을 함께 누렸다 | 4 |
+| [KO](tickers/KO - The Coca-Cola Company.md) | 2026-11-29 | 🟢 +0.07 | 코카콜라는 TD코웬이 목표가를 112달러로 올리며 2027년 최선호주로 제시해 월가 신뢰가 더 쌓였다 | 1 |
+| [PEP](tickers/PEP - PepsiCo.md) | 2026-11-29 | ⚪ +0.00 | 펩시코는 이번 주 자체 뉴스 없이 조용했고 코카콜라와의 월가 신뢰도 격차만 이어졌다 | 1 |
+| [PG](tickers/PG - Procter and Gamble.md) | 2026-11-29 | ⚪ +0.00 | P&G는 이번 주 자체 뉴스 없이 조용했고 지난주 공개한 구조조정 계획의 여진만 남아있다 | 2 |
+| [MO](tickers/MO - Altria Group.md) | 2026-11-29 | ⚪ +0.00 | 알트리아는 이번 주 자체 뉴스 없이 조용했고 FDA 소송 관련 후속 소식도 없었다 | 1 |
+| [MCD](tickers/MCD - McDonalds Corporation.md) | 2026-11-29 | ⚪ +0.00 | 맥도날드는 이번 주 자체 뉴스 없이 조용했고 지난주 우버 제휴 확대 소식의 여진만 남아있다 | 0 |
+| [HD](tickers/HD - The Home Depot.md) | 2026-11-29 | ⚪ +0.01 | 홈디포는 자체 뉴스는 없었지만 블랙프라이데이 가전 수요 호조와 경쟁사 로우스 투자의견 하향이 상대적으로 유리했다 | 1 |
+| [NKE](tickers/NKE - NIKE Inc.md) | 2026-11-29 | ⚪ +0.00 | 나이키는 이번 주 자체 뉴스 없이 조용했고 지난주 인베스터데이 충격의 여진이 이어지고 있다 | 3 |
+| [SBUX](tickers/SBUX - Starbucks Corporation.md) | 2026-11-29 | ⚪ +0.00 | 스타벅스는 이번 주 자체 뉴스 없이 조용했고 지난주 레드컵데이 매출 기록의 모멘텀이 이어지고 있다 | 2 |
 
 ### 산업재 / 방산
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [CAT](tickers/CAT - Caterpillar Inc.md) | 2026-11-22 | ⚪ +0.04 | 캐터필러는 3분기 매출이 17% 늘었지만 밸류에이션 부담에 주가가 하락했고, 대형 딜러십을 인수해 유통망을 강화했다 | 4 |
-| [DE](tickers/DE - Deere & Company.md) | 2026-11-22 | ⚪ -0.01 | 디어는 아이오와 공장 2곳의 단계적 폐쇄를 발표했고 11월 25일 4분기 실적 발표를 앞두고 있다 | 6 |
-| [BA](tickers/BA - The Boeing Company.md) | 2026-11-22 | 🟢 +0.05 | 보잉은 필리핀항공으로부터 787 드림라이너 15대 확정 주문을 받았지만 10월 인도량은 전월보다 둔화됐다 | 5 |
-| [LMT](tickers/LMT - Lockheed Martin Corp.md) | 2026-11-22 | 🟢 +0.11 | 록히드마틴은 한국 대통령 전용헬기 수주와 패트리엇 로켓모터 증산 계약으로 꾸준한 수주 흐름을 이어갔다 | 7 |
-| [RTX](tickers/RTX - RTX Corporation.md) | 2026-11-22 | ⚪ +0.03 | RTX는 저가 훈련로켓 시험에 성공했지만 이번 주는 큰 수주나 실적 발표 없이 조용했다 | 4 |
-| [NOC](tickers/NOC - Northrop Grumman Corp.md) | 2026-11-22 | 🟢 +0.10 | 노스롭그루먼은 패트리엇 요격미사일용 로켓모터를 16억달러 규모로 추가 생산하는 계약을 따냈다 | 6 |
-| [HON](tickers/HON - Honeywell International.md) | 2026-11-22 | 🟢 +0.06 | 허니웰은 3분기 조정이익이 34% 서프라이즈를 내며 연간 가이던스를 올렸지만 매출은 소폭 부진했다 | 6 |
-| [GE](tickers/GE - GE Aerospace.md) | 2026-11-22 | ⚪ +0.02 | GE에어로스페이스는 3분기 가이던스를 올렸지만 현금흐름이 14% 줄었고, 필리핀항공 엔진 수주로 장기 일감을 확보했다 | 5 |
-| [UPS](tickers/UPS - United Parcel Service.md) | 2026-11-22 | 🟢 +0.15 | UPS는 호주 헬스케어 물류업체 인수를 발표했고 3분기 실적 호조로 성장 모멘텀을 이어갔다 | 4 |
-| [FDX](tickers/FDX - FedEx Corporation.md) | 2026-11-22 | ⚪ +0.00 | 페덱스는 자체 뉴스 없이 조용한 한 주를 보냈는데, 경쟁사 UPS의 신사업 확장과 대조적이다 | 6 |
-| [AVAV](tickers/AVAV - AeroVironment Inc.md) | 2026-11-22 | ⚪ -0.02 | 에어로바이런먼트는 중동向 레이저 수출계약을 따냈지만 발표 당일에도 주가는 밸류에이션 우려로 떨어졌다 | 5 |
-| [KTOS](tickers/KTOS - Kratos Defense.md) | 2026-11-22 | 🟢 +0.08 | 크라토스는 분기 매출이 크게 늘고 수주잔고도 최대치를 찍었지만 주가는 오히려 52주 신저가에 가까워졌다 | 4 |
-| [012450.KS](tickers/012450.KS - Hanwha Aerospace.md) | 2026-11-22 | 🟢 +0.07 | 한화에어로스페이스는 미국 해군 함정 건조계약과 국산 항공엔진 사업을 따냈지만 주가는 업종 조정 속에 2주 연속 내렸다 | 3 |
-| [079550.KS](tickers/079550.KS - LIG Nex1.md) | 2026-11-22 | ⚪ -0.03 | LIG넥스원은 2년 입찰제한을 법원에서 일단 피했지만 3분기 이익이 크게 줄어든 점이 함께 부각됐다 | 4 |
+| [CAT](tickers/CAT - Caterpillar Inc.md) | 2026-11-29 | 🟢 +0.16 | 캐터필러는 AI 데이터센터발 수주잔고가 사상 최고치를 다시 썼고 주가도 한 주간 9% 넘게 올랐다 | 4 |
+| [DE](tickers/DE - Deere & Company.md) | 2026-11-29 | 🔴 -0.11 | 디어는 4분기 EPS가 컨센서스를 밑돌았고 매출도 소폭 줄며 농기계 수요 회복이 더딤을 보여줬다 | 7 |
+| [BA](tickers/BA - The Boeing Company.md) | 2026-11-29 | 🟢 +0.09 | 보잉은 말레이시아항공그룹의 787 신규 주문 소식에 주가가 한 주간 7% 넘게 올랐다 | 6 |
+| [LMT](tickers/LMT - Lockheed Martin Corp.md) | 2026-11-29 | 🟢 +0.09 | 록히드마틴은 애널리스트들의 선호주 재지목으로 주가가 오르고 해군 전투체계 계약도 추가로 확보했다 | 7 |
+| [RTX](tickers/RTX - RTX Corporation.md) | 2026-11-29 | 🟢 +0.11 | RTX는 프랫앤휘트니를 통해 F-35 엔진 유지보수 25억달러 규모 해군 계약을 새로 따냈다 | 4 |
+| [NOC](tickers/NOC - Northrop Grumman Corp.md) | 2026-11-29 | 🟢 +0.09 | 노스롭그루먼은 해군발 대형 계약을 추가 수주했고 Mizuho의 신규 매수 커버리지로 주가도 한 주간 5% 넘게 올랐다 | 6 |
+| [HON](tickers/HON - Honeywell International.md) | 2026-11-29 | ⚪ +0.03 | 허니웰은 추수감사절 연휴로 조용했지만 빌딩·보안 자동화 신제품을 새로 공개했다 | 6 |
+| [GE](tickers/GE - GE Aerospace.md) | 2026-11-29 | ⚪ -0.03 | GE에어로스페이스는 방산·시스템 부문 대표가 내년 1분기 퇴임을 발표하며 리더십 공백 우려가 생겼다 | 6 |
+| [UPS](tickers/UPS - United Parcel Service.md) | 2026-11-29 | 🟢 +0.07 | UPS는 유가 하락 수혜로 주가가 추수감사절 주간 6% 넘게 올랐다 | 4 |
+| [FDX](tickers/FDX - FedEx Corporation.md) | 2026-11-29 | ⚪ -0.03 | 페덱스는 화물기가 추수감사절 저녁 마이애미공항에서 활주로를 이탈해 FAA·NTSB 조사를 받게 됐다 | 7 |
+| [AVAV](tickers/AVAV - AeroVironment Inc.md) | 2026-11-29 | ⚪ -0.03 | 에어로바이런먼트는 Mizuho의 신규 매수 커버리지에도 주가가 52주 신저가를 다시 썼다 | 5 |
+| [KTOS](tickers/KTOS - Kratos Defense.md) | 2026-11-29 | ⚪ +0.03 | 크라토스는 Mizuho의 매수 커버리지와 기존 계약 재조명에 주가가 반등했지만 Zacks는 투자의견을 낮췄다 | 4 |
+| [012450.KS](tickers/012450.KS - Hanwha Aerospace.md) | 2026-11-29 | 🟢 +0.13 | 한화에어로스페이스는 K9 자주포가 11개국 수출을 달성하고 미 육군 제식명까지 받으며 호재가 이어졌다 | 4 |
+| [079550.KS](tickers/079550.KS - LIG Nex1.md) | 2026-11-29 | ⚪ -0.02 | LIG D&A는 실적 쇼크 여파로 목표주가가 낮춰졌지만 매수 의견과 수주잔고 성장 전망은 유지됐다 | 4 |
 
 ### 부동산 (REITs)
 
@@ -230,16 +230,16 @@ sources: []
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [VZ](tickers/VZ - Verizon Communications.md) | 2026-11-22 | 🟢 +0.16 | 버라이즌은 3분기 신규 가입자가 5년 내 최대를 기록하며 가이던스를 올렸지만 매출은 기대치에 못 미쳤다 | 8 |
-| [T](tickers/T - AT&T Inc.md) | 2026-11-22 | 🟢 +0.12 | AT&T는 인터넷 신규가입이 역대 최대를 기록했지만 일회성 손실 반영으로 순이익이 급감해 주가가 하락했다 | 6 |
-| [TMUS](tickers/TMUS - T-Mobile US.md) | 2026-11-22 | 🟢🟢 +0.21 | T모바일은 순이익이 27% 넘게 늘고 배당도 15% 올렸지만 신규 가입 속도는 다소 느려졌다 | 7 |
-| [CMCSA](tickers/CMCSA - Comcast Corporation.md) | 2026-11-22 | 🔴 -0.14 | 컴캐스트는 매출과 가입자가 모두 줄었지만 적자를 내던 유럽 스트리밍 사업은 정리하기로 했다 | 6 |
-| [CHTR](tickers/CHTR - Charter Communications.md) | 2026-11-22 | 🔴🔴 -0.24 | 차터는 대규모 일회성 손실로 적자를 냈고 인터넷 가입자 이탈도 더 심해졌다 | 6 |
-| [NFLX](tickers/NFLX - Netflix Inc.md) | 2026-11-22 | 🔴🔴 -0.23 | 넷플릭스는 주가가 52주 신저가를 기록하며 광고 매출 전망 하향 우려가 커지고 있다 | 6 |
-| [DIS](tickers/DIS - The Walt Disney Company.md) | 2026-11-22 | 🟢🟢 +0.30 | 디즈니는 4분기 실적이 예상을 넘어서고 스트리밍 사업 이익이 크게 늘며 배당과 자사주매입까지 확대했다 | 7 |
-| [SPOT](tickers/SPOT - Spotify Technology.md) | 2026-11-22 | 🟢 +0.06 | 스포티파이는 자체 뉴스는 없었지만 지난 실적 호조의 여진으로 주가가 높은 수준을 유지하고 있다 | 5 |
-| [EA](tickers/EA - Electronic Arts Inc.md) | 2026-11-22 | ⚪ +0.00 | EA는 비상장 전환 이후 공개된 자체 뉴스가 없는 조용한 한 주를 보냈다 | 5 |
-| [TTWO](tickers/TTWO - Take-Two Interactive.md) | 2026-11-22 | 🟢🟢 +0.41 | 테이크투는 기대작이 역대 최고 평점과 기록적인 매출로 출시에 성공했다 | 6 |
+| [VZ](tickers/VZ - Verizon Communications.md) | 2026-11-29 | 🟢 +0.06 | 버라이즌은 AWS向 다크파이버 AI 계약이 재조명됐고 주가는 스페이스X 충격에서 회복세를 이어갔다 | 9 |
+| [T](tickers/T - AT&T Inc.md) | 2026-11-29 | ⚪ +0.00 | AT&T는 이번 주 고유의 새 뉴스 없이 조용했고 스페이스X-부스트모바일 거래는 여전히 미확정이다 | 6 |
+| [TMUS](tickers/TMUS - T-Mobile US.md) | 2026-11-29 | ⚪ +0.00 | T모바일은 이번 주 고유의 새 뉴스 없이 조용했다 | 7 |
+| [CMCSA](tickers/CMCSA - Comcast Corporation.md) | 2026-11-29 | 🔴 -0.05 | 컴캐스트는 4개 주서 994명 감원을 신고하고 4분기에 10억달러 넘는 구조조정 비용을 예고했다 | 7 |
+| [CHTR](tickers/CHTR - Charter Communications.md) | 2026-11-29 | ⚪ +0.00 | 차터는 지난주 비용절감 발표 이후 이번 주는 고유의 새 뉴스 없이 조용했다 | 6 |
+| [NFLX](tickers/NFLX - Netflix Inc.md) | 2026-11-29 | ⚪ +0.00 | 넷플릭스는 지난주 52주 신저가 이후 이번 주는 고유의 새 뉴스 없이 조용했다 | 6 |
+| [DIS](tickers/DIS - The Walt Disney Company.md) | 2026-11-29 | ⚪ +0.00 | 디즈니는 지난주 실적 발표 이후 이번 주는 고유의 새 뉴스 없이 조용했다 | 7 |
+| [SPOT](tickers/SPOT - Spotify Technology.md) | 2026-11-29 | ⚪ +0.00 | 스포티파이는 이번 주 고유의 새 뉴스 없이 조용했다 | 5 |
+| [EA](tickers/EA - Electronic Arts Inc.md) | 2026-11-29 | ⚪ +0.00 | EA는 비상장 전환 이후 공개된 자체 뉴스가 없는 조용한 한 주를 또 보냈다 | 5 |
+| [TTWO](tickers/TTWO - Take-Two Interactive.md) | 2026-11-29 | 🟢🟢 +0.21 | 테이크투는 GTA6 흥행이 이어지며 월스트리트의 연간 실적 추정치가 큰 폭으로 상향됐다 | 7 |
 
 ### 유틸리티 / 전력
 
