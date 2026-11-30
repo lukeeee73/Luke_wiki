@@ -1,7 +1,7 @@
 ---
 title: "국방 AI · 지휘통제 (C2) — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-22
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -47,7 +47,7 @@ AI 기반 지휘통제(C2)·표적인식·군집 오케스트레이션 소프트
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Palantir | Maven Smart System — DoD AI C2 사실상 표준 (한도 $1.3B) | 🟢🟢 +0.28 (2026-11-16) | 3분기 매출이 96% 급증했고 미국 민간기업 매출이 처음으로 정부 매출을 넘어섰지만, 고평가 논쟁은 여전하다 | [PLTR](../../tickers/PLTR - Palantir Technologies Inc.md) |
+| Palantir | Maven Smart System — DoD AI C2 사실상 표준 (한도 $1.3B) | ⚪ +0.02 (2026-11-30) | 팔란티어는 회사 자체 뉴스 없이 기술주 약세 속 소폭 반등했지만 한 달간 여전히 크게 하락한 상태다 | [PLTR](../../tickers/PLTR - Palantir Technologies Inc.md) |
 | Anduril | Lattice OS — 자율체계 통합 SW (비상장, $61B) | — | — | 비상장 |
 | Lockheed · RTX · Northrop | 전통 프라임 — AI 통합 미사일·C2·CCA | 🟢 +0.11 (2026-11-22) | 시콜스키가 한국 대통령 전용헬기 사업자로 선정됐고, 노스롭이 록히드 패트리엇 로켓모터를 16억달러 규모로 추가 생산하는 계약을 따냈다 | [LMT](../../tickers/LMT - Lockheed Martin Corp.md) |
 <!-- PLAYERS_END -->

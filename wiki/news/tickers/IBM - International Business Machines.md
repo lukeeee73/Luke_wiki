@@ -1,7 +1,7 @@
 ---
 title: "IBM - International Business Machines — Routine News Log"
 created: 2026-05-16
-updated: 2026-11-23
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -92,6 +92,21 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+
+### 2026-11-30 (월) — 신호등: ⚪ 잔잔함 (0.00)
+
+**세 줄 요약**
+1. 추수감사절 연휴가 포함된 이번 주, IBM 자체의 새로운 뉴스는 확인되지 않았다.
+2. 지난주 로그된 IBM-마이크로소프트 'Imagine Enterprise' 플랫폼 이후 추가 진전 소식은 아직 없다.
+3. 다음 관전 포인트는 여전히 2027년 1월 27일경 예상되는 4분기·연간 실적이다.
+
+**뉴스 브리핑**
+_지난 한 주(추수감사절 연휴 포함) 내 IBM 자체를 다룬 검증 가능한 신규 뉴스는 확인되지 않았다._
+
+**앞으로 지켜볼 것**
+- [ ] 2027-01-27(예상) 4분기·연간 실적 — 확인할 것: 'Imagine Enterprise' 정식 출시(GA)·가격 공개 여부, 컨설팅 매출 반등 여부 (기존 open claim)
+
+---
 
 ### 2026-11-23 (월) — 신호등: ⚪ 잔잔함 (+0.04)
 

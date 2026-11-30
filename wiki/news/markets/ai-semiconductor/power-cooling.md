@@ -1,7 +1,7 @@
 ---
 title: "전력공급·냉각 장비 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-27
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -47,7 +47,7 @@ sources: ["https://pv-magazine-usa.com/2026/05/11/u-s-transformer-market-faces-s
 |---|---|---|---|---|
 | Vertiv | 전력+액침냉각 (NVIDIA GB200 레퍼런스) · 점유 22% | 🔴 -0.06 (2026-11-27) | 선거발 데이터센터 모라토리엄 우려에 동종업종 중 가장 크게 흔들렸고, 번스타인·코어위브발 반등도 11/16 다시 꺾이며 고베타 패턴을 재확인했다 | [VRT](../../tickers/VRT - Vertiv Holdings Co.md) |
 | Eaton | 변압기·스위치기어·PDU · 점유 12% | ⚪ +0.02 (2026-11-27) | 3분기 매출·이익 모두 사상 최대를 기록했지만, 선거발 데이터센터 모라토리엄 우려로 번스타인의 반등 콜과 11/16 재급락이 반복됐다 | [ETN](../../tickers/ETN - Eaton Corporation plc.md) |
-| Monolithic Power | 고밀도 GPU 전력전달 'last inch' | ⚪ +0.00 (2026-11-23) | 지난주 급등 이후 이번 주는 새로운 뉴스 없이 조용했다 | [MPWR](../../tickers/MPWR - Monolithic Power Systems.md) |
+| Monolithic Power | 고밀도 GPU 전력전달 'last inch' | ⚪ -0.03 (2026-11-30) | 회사 자체의 새 소식은 거의 없었고, 반도체 업종 전반의 변동성 속에 주중 한때 흔들렸지만 주간 전체로는 올랐다 | [MPWR](../../tickers/MPWR - Monolithic Power Systems.md) |
 | Navitas · Infineon · ON | GaN/SiC 800VDC | watchlist 외 | — | `NVTS` |
 | Schneider Electric | 변압기·스위치기어 (해외) · 점유 12% | — | — | 비상장 |
 <!-- PLAYERS_END -->
