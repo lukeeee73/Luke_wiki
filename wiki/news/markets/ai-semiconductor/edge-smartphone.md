@@ -1,7 +1,7 @@
 ---
 title: "온디바이스 AI 스마트폰 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -47,7 +47,7 @@ NPU 탑재 SoC로 생성형 AI를 단말에서 직접 구동하는 스마트폰.
 |---|---|---|---|---|
 | MediaTek | AP-SoC ~40% (물량 1위) · 점유 40% | ⚪ -0.03 (2026-11-24) | 3분기 실적이 기대를 웃돌았는데도 주가는 급락했고, 바이트댄스向 AI 칩 공급 추진 소식이 새 변수로 떠올랐다. | [2454.TW](../../tickers/2454.TW - MediaTek Inc.md) |
 | Qualcomm | ~24% 프리미엄 Android · 점유 24% | ⚪ +0.00 (2026-11-24) | 자체 뉴스 없이 반도체 업종 급락과 반등에 동반됐지만 자동차 부문 성장은 꾸준히 이어지고 있다. | [QCOM](../../tickers/QCOM - QUALCOMM Incorporated.md) |
-| Apple | ~17% 자체 A시리즈 · 점유 17% | ⚪ +0.02 (2026-11-16) | 4분기 실적은 예상을 상회했지만 메모리 원가 우려로 주가는 하락했고, 중국向 아이패드·맥용 AI 기능 승인에는 진전이 있었다 | [AAPL](../../tickers/AAPL - Apple Inc.md) |
+| Apple | ~17% 자체 A시리즈 · 점유 17% | ⚪ -0.01 (2026-11-30) | 이번 주 애플 자체의 주요 뉴스는 거의 없었고, 통신사들이 아이폰18 프로 사이버먼데이 보조금만 역대급으로 확대했다 | [AAPL](../../tickers/AAPL - Apple Inc.md) |
 | Samsung LSI | ~5% Exynos · 점유 5% | 🟢 +0.15 (2026-11-24) | 애플과의 D램 장기공급계약이 마무리 단계에 들어갔고 D램 가격도 추가 상승이 예상된다. | [005930.KS](../../tickers/005930.KS - Samsung Electronics.md) |
 | UNISOC | 저가형 (비상장/중국) · 점유 13% | — | — | 비상장 |
 <!-- PLAYERS_END -->

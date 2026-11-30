@@ -1,7 +1,7 @@
 ---
 title: "AI 소프트웨어·모델 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-16
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -47,9 +47,9 @@ sources: ["https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-th
 |---|---|---|---|---|
 | OpenAI | 프런티어 랩 (비상장, ~$852B 평가) | — | — | 비상장 |
 | Anthropic | 프런티어 랩 (비상장) | — | — | 비상장 |
-| Google DeepMind | Gemini | 🔴 -0.14 (2026-11-16) | 3분기 실적 후 검색광고 성장 둔화와 AI 투자 부담으로 주가가 12%대 급락했고, 새 증권소송까지 겹쳤다 | [GOOGL](../../tickers/GOOGL - Alphabet Inc.md) |
-| Microsoft | OpenAI 제휴 + 자체 | 🟢 +0.18 (2026-11-16) | 애저 성장률이 48%로 가속하며 주가가 사상 최고치를 찍었고, 앤트로픽과 449억달러 규모 애저 계약도 확대했다 | [MSFT](../../tickers/MSFT - Microsoft Corporation.md) |
-| Meta | Llama (오픈웨이트) | 🟢 +0.16 (2026-11-16) | JPMorgan이 알파벳 대신 메타를 최선호 종목으로 교체하며 주가가 올랐고, 저가형 AI 모델과 주식분할 발표도 이어졌다 | [META](../../tickers/META - Meta Platforms Inc.md) |
+| Google DeepMind | Gemini | 🔴 -0.10 (2026-11-30) | 알파벳의 신용부도스와프가 오라클·코어위브와 함께 사상 최고치를 기록하며 주가가 52주 신저가 근처까지 밀렸고, AI 투자금 회수에 대한 의심이 채권시장까지 번지고 있다 | [GOOGL](../../tickers/GOOGL - Alphabet Inc.md) |
+| Microsoft | OpenAI 제휴 + 자체 | ⚪ +0.04 (2026-11-30) | 마이크로소프트가 이그나이트 2026에서 기업용 AI 에이전트 관리 플랫폼을 선보이며 경쟁력을 다졌지만, 6만 명 대상 희망퇴직 마감이 다가오고 있다 | [MSFT](../../tickers/MSFT - Microsoft Corporation.md) |
+| Meta | Llama (오픈웨이트) | 🔴 -0.10 (2026-11-30) | AI 거품 우려로 빅테크 전반이 팔리며 메타도 9월 고점보다 23% 빠졌고 JP모건이 목표가를 낮췄지만, 매수 의견은 유지했고 주가는 금요일 반등했다 | [META](../../tickers/META - Meta Platforms Inc.md) |
 | xAI | Grok (비상장) | — | — | 비상장 |
 <!-- PLAYERS_END -->
 

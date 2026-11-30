@@ -1,7 +1,7 @@
 ---
 title: "맞춤형 AI ASIC·XPU — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -49,10 +49,10 @@ sources: ["https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-a
 |---|---|---|---|---|
 | Broadcom | 코디자인 ~60% (Google·Meta·OpenAI) · 점유 60% | 🟢 +0.08 (2026-11-24) | 반도체 업종 전반의 매도세에서 벗어나 AI 인프라 수요가 재확인됐지만 밸류에이션 부담은 여전하다. | [AVGO](../../tickers/AVGO - Broadcom Inc.md) |
 | Marvell | ~25% (Amazon·Microsoft) · 점유 25% | ⚪ -0.01 (2026-11-24) | 12/1 실적 발표를 앞둔 공백기에 업종 셀오프로 주가가 떨어졌지만 신규 이사 선임 등 거버넌스 보강이 있었다. | [MRVL](../../tickers/MRVL - Marvell Technology, Inc.md) |
-| Google TPU | 최대 내부 XPU (v7 Ironwood) | 🔴 -0.14 (2026-11-16) | 3분기 실적 후 검색광고 성장 둔화와 AI 투자 부담으로 주가가 12%대 급락했고, 새 증권소송까지 겹쳤다 | [GOOGL](../../tickers/GOOGL - Alphabet Inc.md) |
-| Amazon Trainium | Trainium3 (3nm) | ⚪ +0.04 (2026-11-16) | AWS 매출이 39% 성장하고 마진도 개선됐지만, 대규모 투자계획 부담 우려로 주가는 약세를 보였다 | [AMZN](../../tickers/AMZN - Amazon.com Inc.md) |
-| Microsoft Maia | 내부용 자체 실리콘 | 🟢 +0.18 (2026-11-16) | 애저 성장률이 48%로 가속하며 주가가 사상 최고치를 찍었고, 앤트로픽과 449억달러 규모 애저 계약도 확대했다 | [MSFT](../../tickers/MSFT - Microsoft Corporation.md) |
-| Meta MTIA | 추론·랭킹용 자체 칩 | 🟢 +0.16 (2026-11-16) | JPMorgan이 알파벳 대신 메타를 최선호 종목으로 교체하며 주가가 올랐고, 저가형 AI 모델과 주식분할 발표도 이어졌다 | [META](../../tickers/META - Meta Platforms Inc.md) |
+| Google TPU | 최대 내부 XPU (v7 Ironwood) | 🔴 -0.10 (2026-11-30) | 알파벳의 신용부도스와프가 오라클·코어위브와 함께 사상 최고치를 기록하며 주가가 52주 신저가 근처까지 밀렸고, AI 투자금 회수에 대한 의심이 채권시장까지 번지고 있다 | [GOOGL](../../tickers/GOOGL - Alphabet Inc.md) |
+| Amazon Trainium | Trainium3 (3nm) | ⚪ +0.04 (2026-11-30) | 경영진의 사전계획 주식 매도와 클라우드 둔화 경고로 흔들렸지만, 블랙프라이데이 매출 호조에 다시 올라 호재와 악재가 팽팽했다 | [AMZN](../../tickers/AMZN - Amazon.com Inc.md) |
+| Microsoft Maia | 내부용 자체 실리콘 | ⚪ +0.04 (2026-11-30) | 마이크로소프트가 이그나이트 2026에서 기업용 AI 에이전트 관리 플랫폼을 선보이며 경쟁력을 다졌지만, 6만 명 대상 희망퇴직 마감이 다가오고 있다 | [MSFT](../../tickers/MSFT - Microsoft Corporation.md) |
+| Meta MTIA | 추론·랭킹용 자체 칩 | 🔴 -0.10 (2026-11-30) | AI 거품 우려로 빅테크 전반이 팔리며 메타도 9월 고점보다 23% 빠졌고 JP모건이 목표가를 낮췄지만, 매수 의견은 유지했고 주가는 금요일 반등했다 | [META](../../tickers/META - Meta Platforms Inc.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)

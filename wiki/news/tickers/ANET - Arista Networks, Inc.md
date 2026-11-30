@@ -1,7 +1,7 @@
 ---
 title: "ANET - Arista Networks, Inc. — Routine News Log"
 created: 2026-07-06
-updated: 2026-11-23
+updated: 2026-11-30
 domain: finance
 type: claim
 weight: reference
@@ -59,6 +59,29 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+
+### 2026-11-30 (월) — 신호등: ⚪ 잔잔함 (+0.01)
+
+**세 줄 요약**
+1. 추수감사절 연휴로 거래가 뜸했던 이번 주, 아리스타 자체의 큰 뉴스는 없었다.
+2. 기관투자자 Anomaly Capital Management가 아리스타 지분을 새로 매수했다는 공시가 나왔다.
+3. 엔비디아는 11월17일 이사회가 젠슨 황 전 CEO의 복귀 계획이 없다고 재확인하며 영구 후임자를 찾고 있어, AI 인프라 생태계의 리더십 공백이 이어지고 있다.
+
+**뉴스 브리핑**
+
+**① 기관투자자 Anomaly Capital Management, 아리스타 신규 지분 매수** ⚪
+- **무슨 일**: 기관투자자 Anomaly Capital Management가 아리스타 네트웍스 주식을 신규로 매수했다는 공시가 나왔다.
+- **왜 중요**: 3분기 깜짝실적(매출 +58.5%) 이후에도 기관 자금이 계속 들어오고 있다는 완만한 긍정 신호다.
+- **주가에 의미**: 중립~완만한 호재. 개별 공시 하나의 영향력은 제한적이다.
+- 출처: [MarketBeat](https://www.marketbeat.com/instant-alerts/filing-arista-networks-inc-anet-stock-acquired-by-anomaly-capital-management-lp-2026-11-29/) · 2026-11-29
+
+**경쟁 구도 한눈에**
+- 엔비디아 이사회가 11/17 젠슨 황 전 CEO의 복귀 계획이 없다고 재확인하고, 헤드헌팅 업체(Heidrick & Struggles)를 통해 영구 후임을 찾고 있다고 밝혔다 → 아리스타 스위치 수요의 최대 축인 엔비디아 생태계의 리더십 공백이 길어지면 AI 인프라 투자심리 전반에 단기 변동성 요인이 될 수 있다. 다만 아리스타 자체 수요(3분기 +58.5%)는 아직 흔들리지 않고 있다.
+
+**앞으로 지켜볼 것**
+- [ ] 2027년 2월경(예상) 4분기 실적 — 확인할 것: 185억달러 가이던스 유지 여부, 마벨-루멘텀 통합 영향 (기존 open claim)
+
+---
 
 ### 2026-11-23 (월) — 신호등: 🟢 순풍 (+0.16)
 
