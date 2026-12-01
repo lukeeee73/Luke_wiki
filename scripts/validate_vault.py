@@ -23,6 +23,7 @@ ALLOWED_TOP_LEVEL_DIRS = {
     "inbox",
     "scripts",
     "sources",
+    "v2",
     "wiki",
 }
 FRONTMATTER_RE = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
