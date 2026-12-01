@@ -1,7 +1,7 @@
 ---
 title: "식각·증착 장비 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -45,9 +45,9 @@ sources: ["https://www.semi.org/en/semi-press-release/global-total-semiconductor
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Applied Materials | 종합 1위 (~30–35%) · 점유 30% | 🟢 +0.18 (2026-11-24) | 사상 최대 실적을 냈는데도 업종 매도세에 급락했다가 이후 반등했다. | [AMAT](../../tickers/AMAT - Applied Materials.md) |
-| Lam Research | 식각·증착 (메모리 강세) · 점유 20% | 🟢 +0.18 (2026-11-24) | 250억 달러 규모 자사주매입·배당 승인 이후 장비주 중 가장 큰 폭으로 반등했다. | [LRCX](../../tickers/LRCX - Lam Research Corp.md) |
-| Tokyo Electron | 코터/디벨로퍼 1위 · 점유 18% | 🟢🟢 +0.24 (2026-11-24) | 연간 순이익 50% 증가 전망과 반도체 장비 시장 성장 전망을 내놓으며 장비주 중 가장 강한 순풍을 탔다. | [TOELY](../../tickers/TOELY - Tokyo Electron Limited.md) |
+| Applied Materials | 종합 1위 (~30–35%) · 점유 30% | ⚪ -0.04 (2026-12-01) | 중국 수출규제 우려로 장비주 전반이 흔들리며 주가가 6% 빠졌지만, 중국 매출 비중을 낮춰둔 덕에 경쟁사보다 충격이 상대적으로 작다는 평가다. | [AMAT](../../tickers/AMAT - Applied Materials.md) |
+| Lam Research | 식각·증착 (메모리 강세) · 점유 20% | ⚪ -0.03 (2026-12-01) | 중국 매출 비중이 업계에서 가장 높아 수출규제 우려에 5개 장비사 중 가장 크게(7%) 떨어졌지만, AI 메모리용 식각 기술 우위는 여전하다. | [LRCX](../../tickers/LRCX - Lam Research Corp.md) |
+| Tokyo Electron | 코터/디벨로퍼 1위 · 점유 18% | 🔴 -0.10 (2026-12-01) | 일본도 150일 내 대중국 수출통제에 동참하라는 미국 법안 리스크에 노출돼 있고, 중국 매출 비중도 여전히 30% 안팎으로 높은 편이다. | [TOELY](../../tickers/TOELY - Tokyo Electron Limited.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)

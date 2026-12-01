@@ -1,7 +1,7 @@
 ---
 title: "네오클라우드 · GPU 클라우드 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-30
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -50,7 +50,7 @@ sources: ["https://www.srgresearch.com/articles/neoclouds-currently-growing-by-o
 | CoreWeave | 최대 독립 네오클라우드 — Q1’26 매출 $2.08B(+112%), 잔고 $99.4B | 🔴 -0.10 (2026-11-30) | 회사채가 사상 최저치로, 신용위험지표는 사상 최고치로 가는 와중에도 45억달러 규모 신규 대출을 계속 추진하고 있다 | [CRWV](../../tickers/CRWV - CoreWeave, Inc.md) |
 | Nebius | 2위권 급성장 — 잔고 ~$50B(Meta·MS), 계약전력 3GW+ | 🔴 -0.09 (2026-11-30) | 이번 주 월요일 22% 급등, 수요일 11%대 급락, 금요일 반등으로 크게 출렁였는데, 회사 고유 뉴스보다는 업종 전반의 변동성 때문이었다 | [NBIS](../../tickers/NBIS - Nebius Group N.V.md) |
 | Oracle OCI | 준네오클라우드 — OpenAI Stargate $300B, capex/매출 76% | 🔴 -0.12 (2026-11-30) | 오라클 장기채 수익률이 9%대까지 오르고 주가가 52주 신저가를 기록했지만, 기술주 전반 반등에 힘입어 사흘 만에 일부 회복했다 | [ORCL](../../tickers/ORCL - Oracle Corporation.md) |
-| NVIDIA | 공급자 겸 앵커 투자자 — $110B+ 순환금융의 중심 | 🟢 +0.12 (2026-11-24) | 리더십 공백 속에서도 3분기 매출이 103% 급증하며 서프라이즈를 냈고, 이사회는 젠슨 황의 복귀는 없다고 공식 확인했다. | [NVDA](../../tickers/NVDA - NVIDIA Corporation.md) |
+| NVIDIA | 공급자 겸 앵커 투자자 — $110B+ 순환금융의 중심 | 🔴 -0.16 (2026-12-01) | CEO 젠슨 황이 스캔들로 사임한 뒤 오늘 미국 의회 비공개 청문에 출석하며 경영진·수출규제 리스크가 주가의 최대 변수가 됐다. | [NVDA](../../tickers/NVDA - NVIDIA Corporation.md) |
 | Crusoe · Lambda · Together | 비상장 — 에너지 연계·MS 계약·추론 특화 | — | — | 비상장 |
 | IREN · Cipher · Core Scientific | 채굴사→AI 전환 — 전력자산 재평가 (MS $9.7B 등) | watchlist 외 | — | `IREN` |
 <!-- PLAYERS_END -->

@@ -1,7 +1,7 @@
 ---
 title: "데이터센터 네트워킹 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-30
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -45,11 +45,11 @@ GPU를 잇는 스위치 패브릭 — 스케일업(NVLink)과 스케일아웃(In
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| NVIDIA | NVLink 스케일업 준독점 + Spectrum-X · 점유 40% | 🟢 +0.12 (2026-11-24) | 리더십 공백 속에서도 3분기 매출이 103% 급증하며 서프라이즈를 냈고, 이사회는 젠슨 황의 복귀는 없다고 공식 확인했다. | [NVDA](../../tickers/NVDA - NVIDIA Corporation.md) |
-| Broadcom | 머천트 스위치 실리콘(Tomahawk) | 🟢 +0.08 (2026-11-24) | 반도체 업종 전반의 매도세에서 벗어나 AI 인프라 수요가 재확인됐지만 밸류에이션 부담은 여전하다. | [AVGO](../../tickers/AVGO - Broadcom Inc.md) |
+| NVIDIA | NVLink 스케일업 준독점 + Spectrum-X · 점유 40% | 🔴 -0.16 (2026-12-01) | CEO 젠슨 황이 스캔들로 사임한 뒤 오늘 미국 의회 비공개 청문에 출석하며 경영진·수출규제 리스크가 주가의 최대 변수가 됐다. | [NVDA](../../tickers/NVDA - NVIDIA Corporation.md) |
+| Broadcom | 머천트 스위치 실리콘(Tomahawk) | 🟢 +0.08 (2026-12-01) | 맞춤형 AI칩(ASIC) 사업 덕에 구조적으로 유리한 위치지만, AI주 전반 매도세에 최근 2주 동반 하락했고 12/9 실적 발표를 앞두고 있다. | [AVGO](../../tickers/AVGO - Broadcom Inc.md) |
 | Arista | DC 이더넷 ~19% · 점유 20% | ⚪ +0.01 (2026-11-30) | 아리스타는 이번 주 자체 뉴스 없이 기관투자자의 신규 매수 공시만 나왔고, 엔비디아의 CEO 공석 장기화가 AI 인프라 섹터 전반의 불확실성 요인으로 남아있다 | [ANET](../../tickers/ANET - Arista Networks, Inc.md) |
 | Cisco | 기존 강자, AI 점유율 하락 · 점유 15% | watchlist 외 | — | `CSCO` |
-| Marvell | DPU·커스텀 실리콘 | ⚪ -0.01 (2026-11-24) | 12/1 실적 발표를 앞둔 공백기에 업종 셀오프로 주가가 떨어졌지만 신규 이사 선임 등 거버넌스 보강이 있었다. | [MRVL](../../tickers/MRVL - Marvell Technology, Inc.md) |
+| Marvell | DPU·커스텀 실리콘 | 🟢 +0.06 (2026-12-01) | 오늘 3분기 실적 발표를 앞두고, 최근 발표한 루멘텀 1150억 달러 인수가 AI 광연결 사업 확장이라는 기대와 지분 희석 우려를 동시에 주고 있다. | [MRVL](../../tickers/MRVL - Marvell Technology, Inc.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)

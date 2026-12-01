@@ -1,7 +1,7 @@
 ---
 title: "맞춤형 AI ASIC·XPU — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-30
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -47,8 +47,8 @@ sources: ["https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-a
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Broadcom | 코디자인 ~60% (Google·Meta·OpenAI) · 점유 60% | 🟢 +0.08 (2026-11-24) | 반도체 업종 전반의 매도세에서 벗어나 AI 인프라 수요가 재확인됐지만 밸류에이션 부담은 여전하다. | [AVGO](../../tickers/AVGO - Broadcom Inc.md) |
-| Marvell | ~25% (Amazon·Microsoft) · 점유 25% | ⚪ -0.01 (2026-11-24) | 12/1 실적 발표를 앞둔 공백기에 업종 셀오프로 주가가 떨어졌지만 신규 이사 선임 등 거버넌스 보강이 있었다. | [MRVL](../../tickers/MRVL - Marvell Technology, Inc.md) |
+| Broadcom | 코디자인 ~60% (Google·Meta·OpenAI) · 점유 60% | 🟢 +0.08 (2026-12-01) | 맞춤형 AI칩(ASIC) 사업 덕에 구조적으로 유리한 위치지만, AI주 전반 매도세에 최근 2주 동반 하락했고 12/9 실적 발표를 앞두고 있다. | [AVGO](../../tickers/AVGO - Broadcom Inc.md) |
+| Marvell | ~25% (Amazon·Microsoft) · 점유 25% | 🟢 +0.06 (2026-12-01) | 오늘 3분기 실적 발표를 앞두고, 최근 발표한 루멘텀 1150억 달러 인수가 AI 광연결 사업 확장이라는 기대와 지분 희석 우려를 동시에 주고 있다. | [MRVL](../../tickers/MRVL - Marvell Technology, Inc.md) |
 | Google TPU | 최대 내부 XPU (v7 Ironwood) | 🔴 -0.10 (2026-11-30) | 알파벳의 신용부도스와프가 오라클·코어위브와 함께 사상 최고치를 기록하며 주가가 52주 신저가 근처까지 밀렸고, AI 투자금 회수에 대한 의심이 채권시장까지 번지고 있다 | [GOOGL](../../tickers/GOOGL - Alphabet Inc.md) |
 | Amazon Trainium | Trainium3 (3nm) | ⚪ +0.04 (2026-11-30) | 경영진의 사전계획 주식 매도와 클라우드 둔화 경고로 흔들렸지만, 블랙프라이데이 매출 호조에 다시 올라 호재와 악재가 팽팽했다 | [AMZN](../../tickers/AMZN - Amazon.com Inc.md) |
 | Microsoft Maia | 내부용 자체 실리콘 | ⚪ +0.04 (2026-11-30) | 마이크로소프트가 이그나이트 2026에서 기업용 AI 에이전트 관리 플랫폼을 선보이며 경쟁력을 다졌지만, 6만 명 대상 희망퇴직 마감이 다가오고 있다 | [MSFT](../../tickers/MSFT - Microsoft Corporation.md) |

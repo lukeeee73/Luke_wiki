@@ -1,7 +1,7 @@
 ---
 title: "AVGO - Broadcom Inc. — Routine News Log"
 created: 2026-05-19
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -75,6 +75,34 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+### 2026-12-01 (화) — 신호등: 🟢 순풍 (+0.08)
+
+**세 줄 요약**
+1. Broadcom은 구글·OpenAI 같은 큰 고객을 위해 '맞춤형 AI칩(ASIC)'을 만들어주는 사업으로 주목받고 있다.
+2. 엔비디아가 만드는 범용 AI칩과 달리, 고객 맞춤형이라 한번 계약하면 쉽게 바꾸기 어려워 매출이 안정적이다.
+3. 최근엔 AI 관련주 전체에 대한 불안감 때문에 반도체 섹터가 함께 출렁이는 모습을 보였다.
+
+**뉴스 브리핑**
+
+**① AI칩 랠리 꺾이며 Broadcom도 반도체 섹터 동반 하락** 🔴
+- **무슨 일**: AI 관련주 전반 밸류에이션 우려가 커지며 Broadcom 주가도 함께 흔들렸다.
+- **왜 중요**: 개별 회사 문제가 아니라 시장 전체 분위기 때문.
+- **주가에 의미**: 단기 변동성 요인이지만 펀더멘털 훼손은 아님.
+- 출처: [24/7 Wall St.](https://247wallst.com/investing/2026/11/13/amd-tumbles-11-broadcom-and-intel-slide-6-as-chip-rally-reverses/) · 2026-11-13
+
+**② Broadcom, 12월 9일 4분기·연간 실적 발표 예정 공식화** ⚪
+- **무슨 일**: Broadcom이 2026 회계연도 4분기와 연간 실적을 12월 9일에 발표한다고 공식 공지했다.
+- **왜 중요**: AI 맞춤칩(ASIC) 수주 현황과 가이던스가 다시 확인될 예정.
+- **주가에 의미**: 지금 당장은 '다음에 확인할 이벤트'에 해당.
+- 출처: [Broadcom IR](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026) · 2026-11-09
+
+**경쟁 구도 한눈에**
+- (엔비디아 경영 불확실성 지속) → 클라우드 기업들이 공급사를 다변화할 때 Broadcom이 대안으로 유리해질 수 있음
+- (Intel 18A 파운드리 외부 고객 확보) → TSMC 외 생산처가 늘면 장기적으로 도움
+
+**앞으로 지켜볼 것**
+- [ ] 12/9 4분기·연간 실적 발표 — 확인할 것: AI 맞춤칩(ASIC) 수주 백로그와 다음 분기 가이던스
+
 ### 2026-11-24 (화) — 신호등: 🟢 순풍 (+0.08)
 
 **세 줄 요약**

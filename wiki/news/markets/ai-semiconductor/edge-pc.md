@@ -1,7 +1,7 @@
 ---
 title: "AI PC — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-30
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -45,10 +45,10 @@ sources: ["https://counterpointresearch.com/en/reports/ai-advanced-pcs-to-surpas
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Intel | ~45–56% (Core Ultra) · 점유 50% | 🟢 +0.17 (2026-11-24) | 18A 공정의 익명 외부 고객을 처음 확보했고 마이크로소프트가 EMIB 패키징 첫 고객이 되며 파운드리 사업에 숨통이 트였다. | [INTC](../../tickers/INTC - Intel Corporation.md) |
+| Intel | ~45–56% (Core Ultra) · 점유 50% | 🔴 -0.17 (2026-12-01) | 최신 18A 공정 첫 외부 고객을 확보하며 파운드리 재건에 좋은 신호를 냈지만, 직전 실적 가이던스 부진과 엔비디아의 지분 매각 소식이 부담으로 남았다. | [INTC](../../tickers/INTC - Intel Corporation.md) |
 | Apple | ~20–24% 자체 M시리즈 · 점유 22% | ⚪ -0.01 (2026-11-30) | 이번 주 애플 자체의 주요 뉴스는 거의 없었고, 통신사들이 아이폰18 프로 사이버먼데이 보조금만 역대급으로 확대했다 | [AAPL](../../tickers/AAPL - Apple Inc.md) |
-| AMD | #3 (Ryzen AI) · 점유 18% | ⚪ -0.01 (2026-11-24) | 숏셀러가 AMD 펌웨어의 중국 제재대상 서버 유출 의혹을 제기해 주가가 급락했지만, 엔비디아가 실적으로 반사이익 기대를 누르는 모습도 겹쳤다. | [AMD](../../tickers/AMD - Advanced Micro Devices.md) |
-| Qualcomm | Snapdragon X (Arm, 최고속 성장) · 점유 5% | ⚪ +0.00 (2026-11-24) | 자체 뉴스 없이 반도체 업종 급락과 반등에 동반됐지만 자동차 부문 성장은 꾸준히 이어지고 있다. | [QCOM](../../tickers/QCOM - QUALCOMM Incorporated.md) |
+| AMD | #3 (Ryzen AI) · 점유 18% | 🟢 +0.17 (2026-12-01) | 데이터센터 매출이 1년 전보다 거의 2배로 늘며 실적 모멘텀은 강하지만, 빅테크 고객에게 준 주식 워런트 비용이 분기 실적에 부담을 줬다. | [AMD](../../tickers/AMD - Advanced Micro Devices.md) |
+| Qualcomm | Snapdragon X (Arm, 최고속 성장) · 점유 5% | 🔴 -0.09 (2026-12-01) | 전체 실적은 예상을 넘었지만 메모리 공급 부족으로 핵심 스마트폰칩 매출이 26% 급감했고, 다만 Arm과의 소송에서는 유리한 판결을 받았다. | [QCOM](../../tickers/QCOM - QUALCOMM Incorporated.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)
