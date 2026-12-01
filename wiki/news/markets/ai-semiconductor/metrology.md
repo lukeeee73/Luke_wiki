@@ -1,7 +1,7 @@
 ---
 title: "계측·검사 장비 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -45,8 +45,8 @@ sources: ["https://247wallst.com/technology-3/2026/05/04/kla-is-gaining-share-as
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| KLA | 계측·검사 ~74% 준독점 · 점유 74% | 🟢 +0.15 (2026-11-24) | 실적 가이던스가 기대를 웃돌았는데도 밸류에이션 부담에 급락했다가 장비주 중 가장 크게 반등했다. | [KLAC](../../tickers/KLAC - KLA Corporation.md) |
-| Applied Materials | ~9.8% (감소중) · 점유 10% | 🟢 +0.18 (2026-11-24) | 사상 최대 실적을 냈는데도 업종 매도세에 급락했다가 이후 반등했다. | [AMAT](../../tickers/AMAT - Applied Materials.md) |
+| KLA | 계측·검사 ~74% 준독점 · 점유 74% | 🟢 +0.06 (2026-12-01) | 중국 수출규제 우려로 장비주 전반이 흔들린 와중에도 검사·계측 중심 사업구조 덕에 거의 영향을 받지 않아 업종 내 안전지대로 평가받았다. | [KLAC](../../tickers/KLAC - KLA Corporation.md) |
+| Applied Materials | ~9.8% (감소중) · 점유 10% | ⚪ -0.04 (2026-12-01) | 중국 수출규제 우려로 장비주 전반이 흔들리며 주가가 6% 빠졌지만, 중국 매출 비중을 낮춰둔 덕에 경쟁사보다 충격이 상대적으로 작다는 평가다. | [AMAT](../../tickers/AMAT - Applied Materials.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)

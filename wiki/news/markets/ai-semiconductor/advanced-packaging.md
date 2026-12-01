@@ -1,7 +1,7 @@
 ---
 title: "첨단 패키징 (CoWoS·SoIC) — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -47,10 +47,10 @@ GPU 로직 다이와 HBM 스택을 실리콘 인터포저 위에 통합 — 가�
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| TSMC | 지배 (CoWoS-L/S·SoIC) · NVDA가 60–63% 선점 · 점유 80% | 🟢 +0.10 (2026-11-24) | 대만 정부 보조금과 AUO 공장 인수로 첨단패키징(CoWoS) 생산능력을 늘렸고, 메모리 사업 진출설은 공식 반박했다. | [TSM](../../tickers/TSM - Taiwan Semiconductor Mfg.md) |
-| Amkor | 2차 CoWoS · 미국 증설 · 점유 5% | ⚪ +0.00 (2026-11-24) | 특별한 새 소식 없이 조용한 한 주를 보냈고, 중국 사업 지분매각 시한은 지났지만 발표는 아직 없다. | [AMKR](../../tickers/AMKR - Amkor Technology, Inc.md) |
+| TSMC | 지배 (CoWoS-L/S·SoIC) · NVDA가 60–63% 선점 · 점유 80% | 🟢 +0.18 (2026-12-01) | 10월 매출이 전년보다 59.7% 늘며 AI 칩 수요 호황이 이어지고 있고, 파운드리 시장 지배력도 삼성·인텔 대비 압도적이다. | [TSM](../../tickers/TSM - Taiwan Semiconductor Mfg.md) |
+| Amkor | 2차 CoWoS · 미국 증설 · 점유 5% | 🟢 +0.15 (2026-12-01) | 컴퓨팅·자동차용 반도체 패키징에서 기록적 실적을 냈고 엔비디아·TSMC와의 협력도 이어지지만, 통신 부문 약세와 AI 밸류에이션 불안으로 주가는 크게 하락한 상태다. | [AMKR](../../tickers/AMKR - Amkor Technology, Inc.md) |
 | ASE | CoWoS + CoWoP 대안 · 점유 12% | watchlist 외 | — | `ASX` |
-| Intel | EMIB/Foveros (오버플로 수주) · 점유 3% | 🟢 +0.17 (2026-11-24) | 18A 공정의 익명 외부 고객을 처음 확보했고 마이크로소프트가 EMIB 패키징 첫 고객이 되며 파운드리 사업에 숨통이 트였다. | [INTC](../../tickers/INTC - Intel Corporation.md) |
+| Intel | EMIB/Foveros (오버플로 수주) · 점유 3% | 🔴 -0.17 (2026-12-01) | 최신 18A 공정 첫 외부 고객을 확보하며 파운드리 재건에 좋은 신호를 냈지만, 직전 실적 가이던스 부진과 엔비디아의 지분 매각 소식이 부담으로 남았다. | [INTC](../../tickers/INTC - Intel Corporation.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)

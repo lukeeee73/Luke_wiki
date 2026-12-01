@@ -1,7 +1,7 @@
 ---
 title: "KLAC - KLA Corporation — Routine News Log"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -54,6 +54,28 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+### 2026-12-01 (화) — 신호등: 🟢 순풍 (+0.06)
+
+**세 줄 요약**
+1. 중국 반도체 장비 수출규제 우려로 업종 전체가 흔들렸지만, KLA는 거의 영향을 받지 않았다(0.6%만 하락).
+2. KLA는 반도체 불량을 검사·측정하는 장비와 서비스가 주력이라 규제의 직격탄을 덜 맞는다.
+3. AI 반도체 생산이 늘어날수록 품질 검사 수요도 함께 늘어나는 구조라 상대적으로 안전한 포지션으로 평가된다.
+
+**뉴스 브리핑**
+
+**① 중국 수출규제 뉴스 속에서도 KLA는 거의 흔들리지 않음** 🟢
+- **무슨 일**: 미국의 MATCH법 추진 소식에 Applied Materials(-6%), Lam Research(-7%)가 크게 떨어진 반면, KLA는 0.6%만 하락했다.
+- **왜 중요**: KLA의 주력 사업은 반도체 불량을 찾아내는 계측·검사 장비로, 식각·증착 장비보다 중국 수출규제 대상에 포함될 가능성이 낮다.
+- **주가에 의미**: 단기적으로 중립~호재. KLA가 상대적으로 안전하다는 점이 재확인됐다.
+- 출처: [24/7 Wall St.](https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/) · 2026-11-25
+
+**경쟁 구도 한눈에**
+- Lam Research는 중국 매출 비중(35%)이 높아 같은 뉴스에 7% 급락 → KLA의 사업구조가 상대적으로 규제에 안전함을 보여주는 대조 사례
+- Applied Materials도 6% 하락 → KLA만 업종 내에서 두드러지게 선방
+
+**앞으로 지켜볼 것**
+- [ ] 12월 NDAA(국방수권법) 심의에서 MATCH법이 계측·검사 장비까지 포함하는지 — 포함 범위가 넓어지면 KLA의 방어력도 약해질 수 있음
+
 ### 2026-11-24 (화) — 신호등: 🟢 순풍 (+0.15)
 
 **세 줄 요약**
