@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the Obsidian vault structure for Luke Wiki.
+"""Validate the Obsidian vault structure for Luke Wiki (notes · entities · concepts + routine news).
 
 This is intentionally lightweight: it catches structural drift without trying to
 parse every markdown nuance. Run from the repository root.
@@ -20,12 +20,14 @@ ALLOWED_TOP_LEVEL_DIRS = {
     ".git",
     ".obsidian",
     "_templates",
-    "inbox",
+    "archive",
+    "raw",
     "scripts",
-    "sources",
-    "v2",
     "wiki",
 }
+ALLOWED_WIKI_ENTRIES = {"index.md", "log.md", "notes", "entities", "concepts", "news"}
+NOTE_NAME_RE = re.compile(r"(\d{4}-\d{2}-\d{2}) .+\.md")
+MY_VIEW_RE = re.compile(r"^## 내 생각\s*$(.*?)(?=^## |\Z)", re.DOTALL | re.MULTILINE)
 FRONTMATTER_RE = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
 SIGNAL_NAME_RE = re.compile(r"\d{4}-\d{2}-\d{2}\.md")
 
@@ -93,8 +95,45 @@ def is_empty_routine_scaffold(path: Path) -> bool:
     return not any(meaningful)
 
 
+def my_view_is_empty(text: str) -> bool:
+    match = MY_VIEW_RE.search(text)
+    if not match:
+        return True
+    body = re.sub(r"<!--.*?-->", "", match.group(1), flags=re.DOTALL)
+    body = re.sub(r"^###.*$", "", body, flags=re.MULTILINE)
+    body = body.replace("(Luke 작성 대기)", "")
+    return not re.sub(r"[-\s]", "", body)
+
+
+def check_knowledge_layer(errors: list[str], warnings: list[str]) -> None:
+    wiki = ROOT / "wiki"
+    for child in wiki.iterdir():
+        if child.name not in ALLOWED_WIKI_ENTRIES:
+            errors.append(f"Unexpected entry in wiki/: {rel(child)} (notes/entities/concepts/news만 허용)")
+    for path in sorted((wiki / "notes").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        fm = frontmatter(path)
+        name = NOTE_NAME_RE.fullmatch(path.name)
+        captured = frontmatter_field(fm, "captured")
+        if not name:
+            errors.append(f"Note must be named 'YYYY-MM-DD 제목.md': {rel(path)}")
+        if not captured:
+            errors.append(f"Note missing 'captured' date: {rel(path)}")
+        elif name and not captured.startswith(name.group(1)):
+            errors.append(f"Note filename date != captured ({captured}): {rel(path)}")
+        if not MY_VIEW_RE.search(text):
+            errors.append(f"Note missing '## 내 생각' section: {rel(path)}")
+        elif my_view_is_empty(text):
+            warnings.append(f"내 생각이 비어 있음: {rel(path)}")
+    for folder, field in (("entities", "type"), ("concepts", "kind")):
+        for path in sorted((wiki / folder).glob("*.md")):
+            if not frontmatter_field(frontmatter(path), field):
+                errors.append(f"{folder} page missing '{field}': {rel(path)}")
+
+
 def main() -> int:
     errors: list[str] = []
+    warnings: list[str] = []
 
     for child in ROOT.iterdir():
         if child.name.startswith(".") and child.name not in {".git", ".gitignore", ".obsidian"}:
@@ -159,7 +198,7 @@ def main() -> int:
                     )
                 ticker_paths[ticker] = relative
 
-        if relative.startswith(("wiki/", "inbox/")):
+        if relative.startswith("wiki/"):
             if not has_frontmatter(path):
                 errors.append(f"Missing YAML frontmatter: {relative}")
 
@@ -169,6 +208,11 @@ def main() -> int:
         errors.append("Missing news folder guide: wiki/news/README.md")
     elif not (news_dir / "tickers").is_dir():
         errors.append("Missing ticker news folder: wiki/news/tickers/")
+
+    check_knowledge_layer(errors, warnings)
+
+    for item in warnings:
+        print(f"warning: {item}")
 
     if errors:
         print("Vault validation failed:\n")

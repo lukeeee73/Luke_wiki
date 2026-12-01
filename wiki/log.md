@@ -1,25 +1,13 @@
 ---
-title: "Wiki Log"
-created: 2026-04-05
-updated: 2026-08-06
-tags: [log, meta]
-sources: []
+title: "Log"
+updated: 2026-12-01
 ---
 
-# Wiki Log
+# Log
 
-위키의 모든 작업 이력을 기록한다. **월별 파일로 분리되어 있다** —
-새 항목은 해당 월 파일(`logs/YYYY-MM.md`) 의 맨 위에 추가한다.
-이 파일 자체에는 이력을 쓰지 않는다 (동시 편집 충돌 방지).
-
-## 월별 이력
-
-| 월 | 항목 수 | 기간 |
-|---|---|---|
-| [2026-08](logs/2026-08.md) | 1 | 2026-08-06 ~ 2026-08-06 |
-| [2026-07](logs/2026-07.md) | 6 | 2026-07-04 ~ 2026-07-16 |
-| [2026-06](logs/2026-06.md) | 6 | 2026-06-05 ~ 2026-06-29 |
-| [2026-05](logs/2026-05.md) | 2 | 2026-05-02 ~ 2026-05-07 |
-| [2026-04](logs/2026-04.md) | 8 | 2026-04-05 ~ 2026-04-19 |
-
-전체 23건.
+## 2026-12-01
+- [STRUCTURE] v2 구조를 루트로 올림. 이전 위키(`wiki/` 64쪽, `sources/`, `inbox/`, `_templates/`)는 `archive/`로 이동. `wiki/news/`는 루틴·대시보드 계약 때문에 경로 유지.
+- [SETUP] 새 구조 초안 생성 (당시 `v2/` 폴더): `CLAUDE.md`, 템플릿 3개(note · entity · concept), `raw/`.
+- [EXAMPLE] 예시 노트 2개 추가. 원본(raw) 없이 기억으로 쓴 개요라 `[!warning]` 표시. 내 생각은 비워 둠.
+  - Dwarkesh Podcast — Dario Amodei → 인물 2명 생성 (인터뷰이·진행자). Anthropic·Scaling Laws 등은 링크만.
+  - Universal Transformers → 개념 [[Loop Transformer]] 생성, 범주 [[AI 아키텍처]] 생성 (Luke 요청). 저자 5명·ACT는 링크만.
