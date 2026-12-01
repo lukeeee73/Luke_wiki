@@ -1,7 +1,7 @@
 ---
 title: "LRCX - Lam Research Corp. — Routine News Log"
 created: 2026-05-19
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -66,6 +66,28 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+### 2026-12-01 (화) — 신호등: ⚪ 중립 (-0.03)
+
+**세 줄 요약**
+1. 미국의 대중국 반도체 장비 수출규제 우려(MATCH법) 소식에 Lam Research 주가가 5개 경쟁사 중 가장 크게(7%) 떨어졌다.
+2. 이는 Lam Research의 중국 매출 비중(35%)이 업계에서 가장 높기 때문이다.
+3. 다만 AI 메모리칩(HBM) 생산에 꼭 필요한 식각 장비에서는 기술 우위를 유지하고 있다.
+
+**뉴스 브리핑**
+
+**① 중국 수출규제 우려로 Lam Research 주가 7% 급락 (업계 최대 낙폭)** 🔴
+- **무슨 일**: 미국 의회의 MATCH법 추진 소식에 반도체 장비주가 일제히 하락했는데, Lam Research는 7% 떨어져 가장 큰 타격을 입었다.
+- **왜 중요**: Lam Research는 중국 매출 비중이 35%로 동종업계에서 가장 높아, 중국向 판매·서비스가 막히면 매출 영향이 가장 크다.
+- **주가에 의미**: 단기적으로 악재. 법안 통과 여부는 아직 불확실하지만, 불확실성 자체가 주가에 부담.
+- 출처: [24/7 Wall St.](https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/) · 2026-11-25
+
+**경쟁 구도 한눈에**
+- KLA는 같은 뉴스에 0.6%만 하락 → 공정관리 중심 사업이라 중국 수출규제에 덜 민감, Lam Research와 사업구조 차이가 뚜렷해짐
+- Applied Materials는 6% 하락 → 중국 매출 비중(25% 미만)이 Lam보다 낮아 상대적으로 선방
+
+**앞으로 지켜볼 것**
+- [ ] 12월 국방수권법(NDAA) 심의 과정에서 MATCH법 포함 여부 — 포함 시 중국 매출 비중이 가장 높은 Lam Research가 가장 큰 영향을 받을 수 있음
+
 ### 2026-11-24 (화) — 신호등: 🟢 순풍 (+0.18)
 
 **세 줄 요약**

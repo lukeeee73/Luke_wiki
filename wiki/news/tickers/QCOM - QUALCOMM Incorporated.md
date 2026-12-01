@@ -1,7 +1,7 @@
 ---
 title: "QCOM - QUALCOMM Incorporated — Routine News Log"
 created: 2026-05-19
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -60,6 +60,35 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+### 2026-12-01 (화) — 신호등: 🔴 역풍 (-0.09)
+
+**세 줄 요약**
+1. Qualcomm은 전체 실적은 예상보다 잘 나왔지만, 주력인 스마트폰용 칩 매출이 1년 전보다 26%나 줄었다.
+2. 원인은 메모리(D램) 가격이 너무 올라서 스마트폰 제조사들이 생산을 줄인 것이다.
+3. 자동차용 반도체 매출은 89% 늘었고, Arm과의 소송에서도 유리한 판결을 받아 다른 쪽에서는 좋은 소식도 있다.
+
+**뉴스 브리핑**
+
+**① Qualcomm 4분기 실적, 전체는 선방했지만 스마트폰칩 매출 26% 급감** 🔴
+- **무슨 일**: 4분기 조정 EPS·매출은 시장 예상치를 넘었지만, 핸드셋 매출은 1년 전보다 26% 줄어든 51.4억달러에 그쳤다.
+- **왜 중요**: 핸드셋 사업은 여전히 가장 큰 매출원이라, 흔들리면 전체 사업에 영향이 크다.
+- **주가에 의미**: 표면적 실적 호조와 핵심 사업 약세가 섞인 혼재 신호.
+- 출처: [Newsquawk](https://www.newsquawk.com/headlines/qualcomm-qcom-q4-2026-usd-adj-eps-217-exp-216-revenue-1044bln-exp-1012bln-handset-revenue-514bln) · 2026-11-04
+
+**② Qualcomm, Arm과의 소송에서 '책임 있음' 판결 — 로열티 절감 가능성** 🟢
+- **무슨 일**: 델라웨어 배심원단이 Arm이 Qualcomm과의 계약을 어겼다고 판단했다. 이를 바탕으로 판사가 향후 5년간 로열티를 깎아줄 수 있는 '유예' 결정을 내릴 가능성이 있다.
+- **왜 중요**: Qualcomm은 Arm의 설계 기술 사용료를 내는데, 이 비용이 줄면 수익성에 직접 도움이 된다.
+- **주가에 의미**: 확정되면 연간 약 3억달러 비용 절감 효과가 기대되는 긍정적 신호.
+- 출처: [Futurum Group](https://futurumgroup.com/insights/qualcomm-wins-liability-verdict-against-arm-with-royalty-suspension-ruling-to-follow/) · 2026-10-01
+
+**경쟁 구도 한눈에**
+- (Micron, 메모리 부족 장기화 전망 속 기록적 실적) → Qualcomm을 괴롭히는 메모리값 상승이 Micron엔 오히려 호재
+- (MediaTek 3분기 순이익 증가) → 중저가·AI 칩 시장 경쟁 심화
+
+**앞으로 지켜볼 것**
+- [ ] Arm 소송 로열티 유예 판결 — 확인할 것: 판사가 실제로 5년간 유예를 인정하는지
+- [ ] 메모리(D램) 가격 동향 — 확인할 것: 공급 부족 완화 신호 여부
+
 ### 2026-11-24 (화) — 신호등: ⚪ 잔잔함 (+0.00)
 
 **세 줄 요약**

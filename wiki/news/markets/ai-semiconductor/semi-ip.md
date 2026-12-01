@@ -1,7 +1,7 @@
 ---
 title: "반도체 IP · EDA — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -45,9 +45,9 @@ sources: ["https://www.synopsys.com/", "https://www.arm.com/"]
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Synopsys | EDA 1위 · 점유 30% | ⚪ +0.00 (2026-11-24) | 조용한 한 주를 보냈고 12/8로 4분기 실적 발표일이 확정됐다. | [SNPS](../../tickers/SNPS - Synopsys, Inc.md) |
-| Cadence | EDA 2위 · 점유 28% | 🟢 +0.05 (2026-11-24) | EU 반도체 협약 체결로 유럽 EDA(설계 소프트웨어) 공급이 확대됐다. | [CDNS](../../tickers/CDNS - Cadence Design Systems.md) |
-| ARM | CPU/GPU IP (ISA 표준) | ⚪ -0.02 (2026-11-24) | 실적 발표 여진으로 주가 변동성이 계속되며 방향성이 뚜렷하지 않다. | [ARM](../../tickers/ARM - Arm Holdings plc.md) |
+| Synopsys | EDA 1위 · 점유 30% | 🟢 +0.07 (2026-12-01) | 반도체 설계 소프트웨어(EDA)와 앤시스 사업이 함께 호조를 보이며 연간 가이던스를 올렸고, 12월 8일 올해 마지막 실적 발표를 앞두고 있다. | [SNPS](../../tickers/SNPS - Synopsys, Inc.md) |
+| Cadence | EDA 2위 · 점유 28% | 🟢 +0.07 (2026-12-01) | 3분기 매출이 22% 늘고 수주잔고가 역대 최고를 기록하며 연간 가이던스를 올렸고, AI 칩 설계 수요 확대가 핵심 성장 동력으로 확인됐다. | [CDNS](../../tickers/CDNS - Cadence Design Systems.md) |
+| ARM | CPU/GPU IP (ISA 표준) | 🟢 +0.05 (2026-12-01) | 2분기 매출이 예상을 넘는 호실적을 냈지만, 퀄컴과의 라이선스 소송에서 일부 패소해 로열티 수익이 최대 5년간 정지될 수 있는 법적 리스크가 남았다. | [ARM](../../tickers/ARM - Arm Holdings plc.md) |
 | Siemens EDA | EDA 3위 (해외) · 점유 12% | — | — | 비상장 |
 <!-- PLAYERS_END -->
 

@@ -1,7 +1,7 @@
 ---
 title: "범용 DRAM·NAND — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -45,9 +45,9 @@ sources: ["https://www.idc.com/resource-center/blog/global-memory-shortage-crisi
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Samsung | DRAM/NAND 1위 · 점유 40% | 🟢 +0.15 (2026-11-24) | 애플과의 D램 장기공급계약이 마무리 단계에 들어갔고 D램 가격도 추가 상승이 예상된다. | [005930.KS](../../tickers/005930.KS - Samsung Electronics.md) |
-| SK Hynix | DRAM 2위 + Solidigm · 점유 34% | 🟢 +0.14 (2026-11-24) | 내년 영업이익 80조원 전망에 목표가가 12% 올랐지만, 중국 다롄 공장은 장비 라이선스 미승인으로 차질을 겪고 있다. | [000660.KS](../../tickers/000660.KS - SK Hynix.md) |
-| Micron | DRAM/NAND 3강 · 점유 22% | 🟢 +0.08 (2026-11-24) | D램 가격이 10~15% 더 오를 것이란 전망에도 주가는 한 달간 20% 빠졌고, 삼성·SK하이닉스 대비 상대적으로 뒤처진 모습이다. | [MU](../../tickers/MU - Micron Technology.md) |
+| Samsung | DRAM/NAND 1위 · 점유 40% | 🟢🟢 +0.24 (2026-12-01) | 코스피 급등장에서 주가가 하루 7% 넘게 올랐고 광주 반도체단지 협약과 텍사스 파운드리 시험가동 기대가 겹쳤지만, 광주단지는 미국 관세압박 변수를 안고 있다. | [005930.KS](../../tickers/005930.KS - Samsung Electronics.md) |
+| SK Hynix | DRAM 2위 + Solidigm · 점유 34% | 🟢🟢 +0.30 (2026-12-01) | HBM 시장 1위 지위로 3분기 기록적 실적과 약 100조원 규모 주주환원 계획을 내놨고, 코스피 급등장에서 주가도 하루 11% 넘게 올랐다. | [000660.KS](../../tickers/000660.KS - SK Hynix.md) |
+| Micron | DRAM/NAND 3강 · 점유 22% | 🟢 +0.14 (2026-12-01) | 12월 9일부터 350억달러 규모 자사주 매입이 가능해지고 목표가도 상향됐지만, HBM 점유율은 SK하이닉스·삼성전자에 밀리고 AI주 매도세에 주가가 흔들렸다. | [MU](../../tickers/MU - Micron Technology.md) |
 | Kioxia | NAND 주요 공급사 | watchlist 외 | — | `285A.T` |
 | SanDisk | NAND (구 WD) | watchlist 외 | — | `SNDK` |
 <!-- PLAYERS_END -->

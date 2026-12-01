@@ -1,7 +1,7 @@
 ---
 title: "AMAT - Applied Materials — Routine News Log"
 created: 2026-05-19
-updated: 2026-11-24
+updated: 2026-12-01
 domain: finance
 type: claim
 weight: reference
@@ -69,6 +69,28 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+### 2026-12-01 (화) — 신호등: ⚪ 중립 (-0.04)
+
+**세 줄 요약**
+1. 미국의 대중국 반도체 장비 수출규제 우려(MATCH법)로 반도체 장비주 전체가 흔들렸고, Applied Materials도 같이 하락했다.
+2. 하지만 Applied Materials는 중국 매출 비중을 이미 2027년 25% 미만으로 줄여놓아, 경쟁사보다 충격이 상대적으로 작을 수 있다.
+3. UBS 등 주요 증권사는 목표가를 유지하며 장기 성장 스토리는 바뀌지 않았다고 본다.
+
+**뉴스 브리핑**
+
+**① 중국 반도체 장비 규제 우려로 Applied Materials 등 장비주 동반 하락** 🔴
+- **무슨 일**: 미국 의회의 MATCH법 추진 소식에 반도체 장비주들이 일제히 하락했다. Applied Materials는 6% 떨어졌다.
+- **왜 중요**: 매출 중 상당 부분이 중국에서 나오기 때문에, 중국向 판매가 더 제한되면 매출에 직접 타격이 될 수 있다.
+- **주가에 의미**: 단기적으로 악재. 다만 UBS는 목표가($575)를 유지해, 장기 펀더멘털은 바뀌지 않았다는 시각도 있다.
+- 출처: [24/7 Wall St.](https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/) · 2026-11-25
+
+**경쟁 구도 한눈에**
+- ASML도 MATCH법으로 2028년 매출 최대 10% 감소 가능성(JP모건) → 업종 전체 리스크, AMAT만의 문제는 아님
+- Lam Research는 중국 매출 비중이 35%로 더 높아 같은 날 7% 하락 → AMAT의 중국 노출(25% 미만)이 상대적으로 낮아 방어력이 있다는 해석
+
+**앞으로 지켜볼 것**
+- [ ] 12월 국방수권법(NDAA)에 MATCH법 조항 포함 여부 — 포함되면 중국 매출 비중이 더 낮은 AMAT이 상대적으로 유리할 수 있음
+
 ### 2026-11-24 (화) — 신호등: 🟢 순풍 (+0.18)
 
 **세 줄 요약**
