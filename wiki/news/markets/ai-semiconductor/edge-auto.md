@@ -1,7 +1,7 @@
 ---
 title: "차량용·자율주행 반도체 — 시장 종합"
 created: 2026-07-06
-updated: 2026-12-01
+updated: 2026-12-02
 domain: finance
 type: claim
 weight: reference
@@ -48,7 +48,7 @@ ADAS·자율주행·디지털 콕핏용 칩. 고가 AD SoC가 다중 센서를 �
 | Mobileye | 카메라 ADAS ~65–70% (점유율 하락중) · 점유 65% | 🟢 +0.05 (2026-12-01) | 3분기 운전자 보조(ADAS) 매출 호조로 연간 전망을 올렸고, 12월 2일 투자자 콘퍼런스에서 로보택시 사업 진행 상황이 추가로 나올 수 있다. | [MBLY](../../tickers/MBLY - Mobileye Global Inc.md) |
 | NVIDIA | 고급 AD/로보택시 (Drive Thor) · 점유 10% | 🔴 -0.16 (2026-12-01) | CEO 젠슨 황이 스캔들로 사임한 뒤 오늘 미국 의회 비공개 청문에 출석하며 경영진·수출규제 리스크가 주가의 최대 변수가 됐다. | [NVDA](../../tickers/NVDA - NVIDIA Corporation.md) |
 | Qualcomm | Snapdragon Ride · 점유 8% | 🔴 -0.09 (2026-12-01) | 전체 실적은 예상을 넘었지만 메모리 공급 부족으로 핵심 스마트폰칩 매출이 26% 급감했고, 다만 Arm과의 소송에서는 유리한 판결을 받았다. | [QCOM](../../tickers/QCOM - QUALCOMM Incorporated.md) |
-| Tesla | 자체 FSD/AI5 실리콘 · 점유 7% | ⚪ -0.02 (2026-11-25) | 스페이스X-테슬라 합병 12월 발표 가능성이 보도됐지만, 3분기 영업이익률 급락이 재확인되며 종합적으로는 중립에 가깝다. | [TSLA](../../tickers/TSLA - Tesla Inc.md) |
+| Tesla | 자체 FSD/AI5 실리콘 · 점유 7% | 🟢 +0.08 (2026-12-02) | 스페이스X 합병 기대·CLSA 목표가 상향에 주가가 올랐으나, 12월 EU 보조주행 승인 투표라는 규제 변수가 남아있다. | [TSLA](../../tickers/TSLA - Tesla Inc.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)
