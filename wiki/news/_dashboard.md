@@ -1,7 +1,7 @@
 ---
 title: "Watchlist News Dashboard"
 created: 2026-05-16
-updated: 2026-12-01
+updated: 2026-12-02
 domain: finance
 type: index
 weight: reference
@@ -111,26 +111,26 @@ sources: []
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [TER](tickers/TER - Teradyne, Inc.md) | 2026-11-25 | ⚪ +0.00 | 11/18 갱신 이후 고유 뉴스는 확인되지 않았고, 반도체 장비株 전반의 변동성만 배경으로 남아있다. | 3 |
-| [HSAI](tickers/HSAI - Hesai Group.md) | 2026-11-25 | ⚪ +0.00 | 11/18 실적 반영 이후 고유 신규 뉴스는 확인되지 않았다. | 3 |
-| [MP](tickers/MP - MP Materials Corp.md) | 2026-11-25 | 🟢 +0.16 | GM向 자석 매출 반영 일정이 추가 확인되고 미중 희토류 수출통제 유예도 연장됐지만, 공급망 리스크 완화는 희소성 프리미엄 서사를 옅게 할 수 있다. | 9 |
-| [6954.T](tickers/6954.T - FANUC Corporation.md) | 2026-11-25 | ⚪ +0.00 | 11/18 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | 2 |
-| [6324.T](tickers/6324.T - Harmonic Drive Systems.md) | 2026-11-25 | ⚪ +0.00 | 11/18 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | 2 |
+| [TER](tickers/TER - Teradyne, Inc.md) | 2026-12-02 | ⚪ +0.00 | 11/25 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | 3 |
+| [HSAI](tickers/HSAI - Hesai Group.md) | 2026-12-02 | ⚪ +0.00 | 11/25 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | 3 |
+| [MP](tickers/MP - MP Materials Corp.md) | 2026-12-02 | 🟢 +0.08 | 태국의 희토류 채굴용 화학물질 수입 제한 추진에 비중국 희토류株가 동반 강세를 보였고, 3분기 매출 서프라이즈(+176% YoY)도 재확인됐다. | 8 |
+| [6954.T](tickers/6954.T - FANUC Corporation.md) | 2026-12-02 | ⚪ +0.00 | 11/25 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | 2 |
+| [6324.T](tickers/6324.T - Harmonic Drive Systems.md) | 2026-12-02 | ⚪ +0.00 | 11/25 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | 2 |
 
 ### 자동차 / 모빌리티
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [TSLA](tickers/TSLA - Tesla Inc.md) | 2026-11-25 | ⚪ -0.02 | 스페이스X-테슬라 합병 12월 발표 가능성이 보도됐지만, 3분기 영업이익률 급락이 재확인되며 종합적으로는 중립에 가깝다. | 8 |
-| [TM](tickers/TM - Toyota Motor Corporation.md) | 2026-11-25 | ⚪ +0.01 | 고유 실적 뉴스는 없었지만 북미법인의 질서있는 경영권 승계 발표가 경쟁사들의 어수선한 소식과 대비됐다. | 7 |
-| [F](tickers/F - Ford Motor Company.md) | 2026-11-25 | 🔴 -0.07 | 11/17 하루 반등에도 주간 기준 약세가 이어졌고, 모건스탠리·RBC 등이 추가로 목표가를 낮췄다. | 7 |
-| [GM](tickers/GM - General Motors Company.md) | 2026-11-25 | 🔴 -0.05 | GM파이낸셜 감원과 반도체 공급 병목 경고가 겹치며 나스닥 이전 이후 반등세가 한 주 만에 꺾였다. | 7 |
-| [STLA](tickers/STLA - Stellantis NV.md) | 2026-11-25 | 🔴 -0.07 | 고유 사업 뉴스는 없었지만 주가가 추가 신저가($3.64)를 기록하며 턴어라운드 기대가 여전히 멀다는 점이 재확인됐다. | 7 |
-| [HMC](tickers/HMC - Honda Motor Co.md) | 2026-11-25 | 🔴 -0.06 | 넥스페리아발 반도체 공급위기로 온타리오 공장이 감산했다가 11/6 절반 가동으로 복귀했다. | 7 |
-| [RIVN](tickers/RIVN - Rivian Automotive.md) | 2026-11-25 | ⚪ +0.02 | 로보틱스 자회사가 공장자동화 목표를 공개해 장기 비용개선 기대를 키웠지만, 전동자전거 자회사 배송 중단이라는 결함 이슈도 함께 나왔다. | 9 |
-| [NIO](tickers/NIO - NIO Inc.md) | 2026-11-25 | ⚪ +0.00 | 3분기 실적발표를 12월1일로 확정했고 오늘 광저우 혁신기술일을 열었지만, 구체적 공개 내용은 아직 보도되지 않았다. | 8 |
-| [005380.KS](tickers/005380.KS - Hyundai Motor Company.md) | 2026-11-25 | ⚪ +0.00 | 이번 주 현대차 고유의 검증 가능한 신규 뉴스는 확인되지 않았다. | 6 |
-| [000270.KS](tickers/000270.KS - Kia Corporation.md) | 2026-11-25 | ⚪ +0.00 | 이번 주 기아 고유의 검증 가능한 신규 뉴스는 확인되지 않았다. | 4 |
+| [TSLA](tickers/TSLA - Tesla Inc.md) | 2026-12-02 | 🟢 +0.08 | 스페이스X 합병 기대와 CLSA의 목표가 상향에 주가가 올랐지만, 12월 중 EU의 '보조주행' 유럽 전역 승인 투표라는 새로운 규제 변수가 생겼다. | 9 |
+| [TM](tickers/TM - Toyota Motor Corporation.md) | 2026-12-02 | ⚪ +0.00 | 토요타 고유의 검증 가능한 신규 뉴스는 확인되지 않았고, 경쟁사들의 11월 판매 실적만 엇갈렸다. | 7 |
+| [F](tickers/F - Ford Motor Company.md) | 2026-12-02 | 🔴 -0.08 | 포드가 2028년 쾰른 공장의 승용차 생산을 완전히 접기로 하며 최대 22억달러 규모의 특별손상비를 예고했다. | 8 |
+| [GM](tickers/GM - General Motors Company.md) | 2026-12-02 | ⚪ +0.01 | CFO의 자사주 매도와 배당 재확인 등 평이한 하루였고, 한국GM은 11월 내수 판매에서 경쟁사 대비 선방했다. | 8 |
+| [STLA](tickers/STLA - Stellantis NV.md) | 2026-12-02 | 🔴 -0.06 | HSBC·씨티의 목표가 하향으로 주가가 소폭 밀렸고, 비핵심 카셰어링 사업(Free2move) 매각을 완료했다. | 8 |
+| [HMC](tickers/HMC - Honda Motor Co.md) | 2026-12-02 | 🟢 +0.07 | 아메리칸 혼다의 11월 미국 판매가 3.1% 늘며, 판매가 둔화된 현대차 등 경쟁사와 대비됐다. | 7 |
+| [RIVN](tickers/RIVN - Rivian Automotive.md) | 2026-12-02 | ⚪ +0.00 | 리비안 고유의 신규 뉴스는 확인되지 않았고, 12/9 예정된 Autonomy & AI Day를 앞두고 관망세다. | 10 |
+| [NIO](tickers/NIO - NIO Inc.md) | 2026-12-02 | 🔴 -0.11 | 3분기 매출은 서프라이즈였지만 4분기 인도 가이던스 쇼크로 주가가 7.3% 급락했고, 11월 인도량도 2개월 연속 뒷걸음질쳤다. | 8 |
+| [005380.KS](tickers/005380.KS - Hyundai Motor Company.md) | 2026-12-02 | 🔴 -0.10 | 11월 글로벌 판매가 5.9% 줄었는데 특히 투싼 부진으로 美 판매가 10.9% 감소하며, 기아에 7개월 연속 美 판매를 역전당했다. | 6 |
+| [000270.KS](tickers/000270.KS - Kia Corporation.md) | 2026-12-02 | 🟢 +0.10 | 11월 글로벌 판매가 6.0% 늘어 9개월 연속 성장세를 이어갔고, 美 판매에서도 현대차를 7개월 연속 앞섰다. | 4 |
 
 ### 바이오 / 제약 / 헬스케어
 
@@ -275,9 +275,9 @@ sources: []
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [329180.KS](tickers/329180.KS - HD Hyundai Heavy Industries.md) | 2026-11-25 | 🔴 -0.05 | LPG운반선 신규 수주와 방산 다각화가 이어졌지만, 뒤늦게 확인된 3분기 순손실 전환으로 목표주가가 잇달아 하향됐다. | 12 |
-| [042660.KS](tickers/042660.KS - Hanwha Ocean Co.md) | 2026-11-25 | 🟢 +0.08 | VLCC 2척을 추가 수주하며 누적 수주가 85억달러를 넘었고, 환율 여건도 우호적으로 유지되고 있다. | 12 |
-| [010140.KS](tickers/010140.KS - Samsung Heavy Industries.md) | 2026-11-25 | 🟢 +0.15 | LNG운반선 추가 수주로 연간 수주 목표 91%를 채우며 조선 3사 중 가장 앞선 수주 흐름을 이어갔다. | 10 |
+| [329180.KS](tickers/329180.KS - HD Hyundai Heavy Industries.md) | 2026-12-02 | ⚪ +0.00 | 24시간 내 고유 신규 뉴스가 확인되지 않아 조용한 하루였다. | 12 |
+| [042660.KS](tickers/042660.KS - Hanwha Ocean Co.md) | 2026-12-02 | ⚪ +0.00 | 24시간 내 고유 신규 뉴스는 없었지만, Leidos 파트너십 관련 미해결 가설이 시한 경과로 종료됐다. | 11 |
+| [010140.KS](tickers/010140.KS - Samsung Heavy Industries.md) | 2026-12-02 | ⚪ +0.00 | 24시간 내 고유 신규 뉴스는 없었지만, 부유식 데이터센터 관련 미해결 가설이 시한 경과로 종료됐다. | 9 |
 | [010620.KS](tickers/010620.KS - HD Hyundai Mipo Dockyard Co. Ltd.md) | 2026-08-19 | — | ⚠️ 2025-12-01 HD현대중공업(329180.KS)에 흡수합병되어 상장폐지됨 — 앞으로는 HD현대중공업 로그에서 다룬다 (watchlist_data.py 정리 필요) | 1 |
 
 ## 최근 시그널

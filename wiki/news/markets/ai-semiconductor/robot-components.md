@@ -1,7 +1,7 @@
 ---
 title: "로봇 구동부품 (감속기·액추에이터·자석) — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-25
+updated: 2026-12-02
 domain: finance
 type: claim
 weight: reference
@@ -45,11 +45,11 @@ sources: ["https://www.intelmarketresearch.com/robot-harmonic-drive-reduction-ge
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Harmonic Drive Systems | 스트레인 웨이브 감속기 글로벌 1위 — 휴머노이드 관절용 신제품 | ⚪ +0.00 (2026-11-25) | 11/18 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | [6324.T](../../tickers/6324.T - Harmonic Drive Systems.md) |
+| Harmonic Drive Systems | 스트레인 웨이브 감속기 글로벌 1위 — 휴머노이드 관절용 신제품 | ⚪ +0.00 (2026-12-02) | 11/18 갱신 이후 고유 신규 뉴스는 확인되지 않았다. | [6324.T](../../tickers/6324.T - Harmonic Drive Systems.md) |
 | Nabtesco | RV 감속기 세계 1위 — 대관절·고하중용 | watchlist 외 | — | `6268.T` |
 | Leaderdrive | 중국 하모닉 감속기 1위 (중국 30–40%, JPM) · 점유 35% | watchlist 외 | — | `688017.SS` |
 | Sanhua · Tuopu | 테슬라 Optimus 액추에이터 모듈 체인 | watchlist 외 | — | `002050.SZ` |
-| MP Materials | 비중국 희토류 채굴→자석 수직계열화 — DoD 우선주 $4억 + 10년 구매보증 | 🟢 +0.16 (2026-11-25) | GM向 자석 매출 반영 일정이 추가 확인되고 미중 희토류 수출통제 유예도 연장됐지만, 공급망 리스크 완화는 희소성 프리미엄 서사를 옅게 할 수 있다. | [MP](../../tickers/MP - MP Materials Corp.md) |
+| MP Materials | 비중국 희토류 채굴→자석 수직계열화 — DoD 우선주 $4억 + 10년 구매보증 | 🟢 +0.08 (2026-12-02) | 태국의 희토류 채굴용 화학물질 수입 제한 추진 소식에 비중국 희토류株가 동반 강세를 보였고, 11/18 엇갈렸던 3분기 매출 해석도 서프라이즈(+176% YoY) 쪽으로 정리됐다. | [MP](../../tickers/MP - MP Materials Corp.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)
