@@ -1,7 +1,7 @@
 ---
 title: "JNJ - Johnson & Johnson — Routine News Log"
 created: 2026-05-16
-updated: 2026-11-26
+updated: 2026-12-03
 domain: finance
 type: claim
 weight: reference
@@ -101,6 +101,18 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+
+### 2026-12-03 (목) — 신호등: ⚪ 잔잔함 (0.00)
+
+**세 줄 요약**
+1. 오늘은 JNJ 자체의 새로 확인된 뉴스가 없었다.
+2. 다만 JNJ가 12월 8일 투자자 대상 "Enterprise Business Review" 행사를 연다는 일정이 확인됐다 — 아직 지나지 않은 미래 이벤트다.
+3. 탈크(활석) 소송 관련 법원 절차도 별도 진전 없이 진행 중이다.
+
+**뉴스 브리핑**: 오늘은 24시간 내 의미 있는 신규 뉴스를 확인하지 못했다.
+
+**앞으로 지켜볼 것**
+- [ ] 12/8 JNJ Enterprise Business Review(투자자 행사) — 확인할 것: 혁신신약(Innovative Medicine)·메드텍 사업 장기 성장 전략과 가이던스 톤 변화
 
 ### 2026-11-26 (목) — 신호등: 🟢 순풍 (+0.08)
 
