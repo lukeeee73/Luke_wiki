@@ -1,7 +1,7 @@
 ---
 title: "전력공급·냉각 장비 — 시장 종합"
 created: 2026-07-06
-updated: 2026-11-30
+updated: 2026-12-04
 domain: finance
 type: claim
 weight: reference
@@ -45,8 +45,8 @@ sources: ["https://pv-magazine-usa.com/2026/05/11/u-s-transformer-market-faces-s
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Vertiv | 전력+액침냉각 (NVIDIA GB200 레퍼런스) · 점유 22% | 🔴 -0.06 (2026-11-27) | 선거발 데이터센터 모라토리엄 우려에 동종업종 중 가장 크게 흔들렸고, 번스타인·코어위브발 반등도 11/16 다시 꺾이며 고베타 패턴을 재확인했다 | [VRT](../../tickers/VRT - Vertiv Holdings Co.md) |
-| Eaton | 변압기·스위치기어·PDU · 점유 12% | ⚪ +0.02 (2026-11-27) | 3분기 매출·이익 모두 사상 최대를 기록했지만, 선거발 데이터센터 모라토리엄 우려로 번스타인의 반등 콜과 11/16 재급락이 반복됐다 | [ETN](../../tickers/ETN - Eaton Corporation plc.md) |
+| Vertiv | 전력+액침냉각 (NVIDIA GB200 레퍼런스) · 점유 22% | 🟢 +0.16 (2026-12-04) | 뉴욕증권거래소 상장 10주년과 AI 인프라 투자심리 회복에 힘입어 최근 열흘 중 가장 많이 올랐다 | [VRT](../../tickers/VRT - Vertiv Holdings Co.md) |
+| Eaton | 변압기·스위치기어·PDU · 점유 12% | 🟢 +0.15 (2026-12-04) | 에너지 인허가 가속법안 기대감에 주가가 올랐고, 번스타인은 매수의견과 목표가를 그대로 유지했다 | [ETN](../../tickers/ETN - Eaton Corporation plc.md) |
 | Monolithic Power | 고밀도 GPU 전력전달 'last inch' | ⚪ -0.03 (2026-11-30) | 회사 자체의 새 소식은 거의 없었고, 반도체 업종 전반의 변동성 속에 주중 한때 흔들렸지만 주간 전체로는 올랐다 | [MPWR](../../tickers/MPWR - Monolithic Power Systems.md) |
 | Navitas · Infineon · ON | GaN/SiC 800VDC | watchlist 외 | — | `NVTS` |
 | Schneider Electric | 변압기·스위치기어 (해외) · 점유 12% | — | — | 비상장 |

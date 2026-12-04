@@ -1,7 +1,7 @@
 ---
 title: "송전망 · 계통 인프라 건설 — 시장 종합"
 created: 2026-07-06
-updated: 2026-09-11
+updated: 2026-12-04
 domain: finance
 type: claim
 weight: reference
@@ -45,11 +45,11 @@ sources: ["https://finance.yahoo.com/markets/stocks/articles/quantas-record-48-5
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Quanta Services | T&D EPC 1위 — 백로그 $48.5B, 변압기 내재화 투자 | 🟢🟢 +0.31 (2026-09-11) | 파이퍼샌들러가 목표가 731달러로 신규 커버리지를 개시하며 저평가를 지적했고 BofA도 비슷한 목표가를 제시해 이번 주 가장 강한 애널리스트 호재를 누렸다. | [PWR](../../tickers/PWR - Quanta Services, Inc.md) |
+| Quanta Services | T&D EPC 1위 — 백로그 $48.5B, 변압기 내재화 투자 | 🟢 +0.06 (2026-12-04) | 뚜렷한 자체 촉매는 없었지만, 웨드부시가 새로 매수의견을 내며 긍정적 시선을 더했다. | [PWR](../../tickers/PWR - Quanta Services, Inc.md) |
 | MasTec | 송전·파이프라인 EPC | watchlist 외 | — | `MTZ` |
 | EMCOR | 전기 시공 — DC 내부 전기공사 강자 | watchlist 외 | — | `EME` |
 | MYR Group | T&D 전문 시공 | watchlist 외 | — | `MYRG` |
-| AEP | 765kV 초고압 송전 확장 발주처 | ⚪ -0.02 (2026-09-11) | 텍사스 ERCOT가 데이터센터 접속 전수감사를 12월 10일까지 완료하겠다고 밝혀 불확실성이 다소 줄었지만, 국채금리 급등이 배경 압박으로 남았다. | [AEP](../../tickers/AEP - American Electric Power.md) |
+| AEP | 765kV 초고압 송전 확장 발주처 | ⚪ +0.00 (2026-12-04) | 새 인프라 전담 사업부를 꾸렸다는 것 외에 특별한 새 소식 없이 조용했다. | [AEP](../../tickers/AEP - American Electric Power.md) |
 <!-- PLAYERS_END -->
 
 ## 시장 뉴스 로그 (최신순)

@@ -1,7 +1,7 @@
 ---
 title: "그리드 접속 · 유틸리티 조달 (FTM) — 시장 종합"
 created: 2026-07-06
-updated: 2026-09-11
+updated: 2026-12-04
 domain: finance
 type: claim
 weight: reference
@@ -47,11 +47,11 @@ sources: ["https://www.latitudemedia.com/news/ercots-large-load-queue-has-nearly
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Dominion | 버지니아 — 세계 최대 DC 클러스터 유틸리티 | 🔴 -0.06 (2026-09-11) | 도미니언 고유의 새 뉴스는 없었고, 국채금리가 3년래 최고 수준까지 오르며 레버리지가 높은 도미니언에 배경 압박이 커졌다. | [D](../../tickers/D - Dominion Energy.md) |
-| AEP | 765kV 송전 최대 — 오하이오 DC 벨트 | ⚪ -0.02 (2026-09-11) | 텍사스 ERCOT가 데이터센터 접속 전수감사를 12월 10일까지 완료하겠다고 밝혀 불확실성이 다소 줄었지만, 국채금리 급등이 배경 압박으로 남았다. | [AEP](../../tickers/AEP - American Electric Power.md) |
-| Exelon | 송배전 전문 — 시카고·필라델피아·볼티모어 | 🔴 -0.06 (2026-09-11) | 회사 고유의 새 뉴스는 없었고, 국채금리가 3년래 최고 수준까지 오르며 순수 송배전 모델인 엑셀론에 압박이 커졌다. | [EXC](../../tickers/EXC - Exelon Corporation.md) |
-| Duke Energy | 동남부 — 캐롤라이나 DC 유치 | 🔴 -0.10 (2026-09-11) | 노스캐롤라이나 법무장관이 요금 인상 증언이 부정확했다고 지적하며 9/20 요금 화해안 결정을 앞두고 정치적 부담이 커졌고, 금리 급등도 역풍이 됐다. | [DUK](../../tickers/DUK - Duke Energy Corporation.md) |
-| Southern | 조지아 — 애틀랜타 DC 급증 대응 | 🔴 -0.07 (2026-09-11) | CEO와 재무책임자가 52주 저점 부근에서 자사주를 매도한 사실이 공시됐고, 국채금리 급등도 겹쳐 회사 고유의 새 호재 없이 조용했다. | [SO](../../tickers/SO - The Southern Company.md) |
+| Dominion | 버지니아 — 세계 최대 DC 클러스터 유틸리티 | ⚪ +0.00 (2026-12-04) | 합병 심사가 다음 단계로 넘어가며 조용히 최종 결정을 기다리는 상태다. | [D](../../tickers/D - Dominion Energy.md) |
+| AEP | 765kV 송전 최대 — 오하이오 DC 벨트 | ⚪ +0.00 (2026-12-04) | 새 인프라 전담 사업부를 꾸렸다는 것 외에 특별한 새 소식 없이 조용했다. | [AEP](../../tickers/AEP - American Electric Power.md) |
+| Exelon | 송배전 전문 — 시카고·필라델피아·볼티모어 | ⚪ +0.00 (2026-12-04) | 실적 발표 이후 새로운 성장 촉매 없이 조용한 흐름이 계속되고 있다. | [EXC](../../tickers/EXC - Exelon Corporation.md) |
+| Duke Energy | 동남부 — 캐롤라이나 DC 유치 | ⚪ +0.00 (2026-12-04) | 노스캐롤라이나 요금 승인이라는 큰 불확실성이 풀린 뒤 특별한 변화 없이 조용했다. | [DUK](../../tickers/DUK - Duke Energy Corporation.md) |
+| Southern | 조지아 — 애틀랜타 DC 급증 대응 | ⚪ +0.00 (2026-12-04) | 실적과 자본조달 발표가 지나간 뒤 특별한 변화 없이 조용한 흐름이 이어지고 있다. | [SO](../../tickers/SO - The Southern Company.md) |
 | NRG Energy | 텍사스 IPP — GEV·부동산과 DC 전력 합작 | watchlist 외 | — | `NRG` |
 <!-- PLAYERS_END -->
 
