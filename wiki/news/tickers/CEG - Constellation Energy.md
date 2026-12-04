@@ -1,7 +1,7 @@
 ---
 title: "CEG - Constellation Energy — Routine News Log"
 created: 2026-05-16
-updated: 2026-11-27
+updated: 2026-12-04
 domain: finance
 type: claim
 weight: reference
@@ -79,6 +79,27 @@ sources: []
 ## 일자별 기록 (역순)
 
 <!-- DAILY_START -->
+### 2026-12-04 (금) — 신호등: ⚪ 잔잔함 (0.00)
+
+**세 줄 요약**
+1. 이번 조사 구간에서 콘스텔레이션 고유의 새로운 가격 민감 뉴스는 확인되지 않았다.
+2. 다만 Calpine 인수의 마지막 규제 조건이었던 PJM 발전자산(4.4GW) 매각이 11/25 LS Power向으로 공식 완료됐다.
+3. 이는 이미 올해 1월 종결된 Calpine 인수의 남은 행정절차를 정리한 것으로, 새로운 성장 촉매는 아니지만 인수 관련 불확실성을 완전히 닫았다는 의미가 있다.
+
+**뉴스 브리핑**
+
+**① Calpine 인수 관련 PJM 발전자산(4.4GW) 매각, LS Power向으로 완료(11/25)** ⚪
+- **무슨 일**: 콘스텔레이션이 Calpine으로부터 물려받은 PJM 권역 천연가스 발전자산 약 4.4GW를 LS Power에 매각하는 절차를 11/25 완료했다고 밝혔다. 이는 올해 1월 종결된 Calpine 인수의 최종 규제 조건을 충족하기 위한 매각이었다.
+- **왜 중요**: 새로운 성장 동력은 아니지만, Calpine 인수를 둘러싼 남은 규제 의무가 모두 정리됐다는 뜻이다.
+- **주가에 의미**: 중립적. 이미 예정된 절차적 매각으로, 사업 방향 자체에는 영향이 없다.
+- 출처: [Constellation Energy](https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html) · 2026-11-25
+
+**앞으로 지켜볼 것**
+- [ ] PJM 2029/30 용량경매(12월 15일 마감) — 확인할 것: 낙찰 용량·가격이 콘스텔레이션 발전설비에 미치는 영향
+- [ ] DOE 최대 $50억 대출 최종 확정 — 확인할 것: 조건 충족 여부 (시한 2027-02-28)
+- [ ] 12/8~9 FOMC 회의 — 확인할 것: 추가 금리 조정 여부
+
+
 ### 2026-11-27 (금) — 신호등: ⚪ 잔잔함 (0.00)
 
 **세 줄 요약**
