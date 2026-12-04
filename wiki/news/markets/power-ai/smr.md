@@ -1,7 +1,7 @@
 ---
 title: "SMR · 차세대 원자로 — 시장 종합"
 created: 2026-07-06
-updated: 2026-09-11
+updated: 2026-12-04
 domain: finance
 type: claim
 weight: reference
@@ -47,7 +47,7 @@ sources: ["https://smrintel.com/state-of-smr-2026/", "https://neutronbytes.com/2
 <!-- PLAYERS_START -->
 | 기업 | 역할 | 최근 시그널 | 핵심 한 줄 | 로그 |
 |---|---|---|---|---|
-| Oklo | Aurora 고속로 — INL 첫 호기 건설, Meta 계약 | 🔴 -0.15 (2026-09-11) | PJM이 FERC에 오클로 프로젝트 복귀 반대 의견을 공식 제출해 규제 불확실성이 이어졌고, 애널리스트의 매수 신규 커버리지도 업종 전반의 동반 조정에 묻혔다. | [OKLO](../../tickers/OKLO - Oklo Inc.md) |
+| Oklo | Aurora 고속로 — INL 첫 호기 건설, Meta 계약 | ⚪ +0.01 (2026-12-04) | 뚜렷한 이유 없이 주가만 하루 7% 올랐을 뿐, 별다른 자체 소식은 확인되지 않았다. | [OKLO](../../tickers/OKLO - Oklo Inc.md) |
 | NuScale | 美 유일 NRC 표준설계인증 SMR | watchlist 외 | — | `SMR` |
 | X-energy | Xe-100 — Amazon $700M 투자, IPO 추진 (비상장) | — | — | 비상장 |
 | Kairos · TerraPower | Google 500MW PPA · Meta Natrium (비상장) | — | — | 비상장 |
