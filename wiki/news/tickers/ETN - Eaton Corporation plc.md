@@ -1,7 +1,7 @@
 ---
 title: "ETN - Eaton Corporation plc — Routine News Log"
 created: 2026-07-17
-updated: 2026-11-27
+updated: 2026-12-04
 domain: finance
 type: claim
 weight: reference
