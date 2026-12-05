@@ -1,7 +1,7 @@
 ---
 title: "Watchlist News Dashboard"
 created: 2026-05-16
-updated: 2026-12-02
+updated: 2026-12-05
 domain: finance
 type: index
 weight: reference
@@ -166,16 +166,16 @@ sources: []
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [JPM](tickers/JPM - JPMorgan Chase and Co.md) | 2026-11-28 | ⚪ -0.02 | JP모건은 외부 벤더발 고객정보 유출과 전국 은행 전산장애를 겪었지만, 자체 리서치팀은 AI 호황을 근거로 내년 증시 목표를 올리며 자신감을 보였다 | 9 |
-| [BAC](tickers/BAC - Bank of America Corp.md) | 2026-11-28 | ⚪ -0.02 | 뱅크오브아메리카는 버크셔의 지분 축소와 업계 공동 전산장애가 겹쳐 주가가 한 주 동안 7.8% 빠졌지만, 새로운 매수의견과 제휴 연장 소식도 함께 나왔다 | 8 |
-| [WFC](tickers/WFC - Wells Fargo and Company.md) | 2026-11-28 | ⚪ -0.01 | 웰스파고는 업계 공동 전산장애에 함께 노출된 것 외에는 고유의 새 소식 없이 조용한 한 주를 보냈다 | 4 |
-| [C](tickers/C - Citigroup Inc.md) | 2026-11-28 | ⚪ -0.01 | 씨티그룹은 특별한 자체 소식 없이 조용했고, 매달 나오는 카드 연체율 공시만 확인됐다 | 6 |
-| [GS](tickers/GS - The Goldman Sachs Group.md) | 2026-11-28 | 🟢 +0.16 | 골드만삭스가 대표주관한 앤트로픽 상장이 사상 최대 규모로 흥행하며 수수료 수익에 긍정적이다 | 5 |
-| [MS](tickers/MS - Morgan Stanley.md) | 2026-11-28 | 🟢 +0.13 | 모건스탠리가 참여한 앤트로픽 상장이 사상 최대 규모로 흥행하며 투자은행 부문 수익에도 긍정적인 신호다 | 7 |
-| [V](tickers/V - Visa Inc.md) | 2026-11-28 | ⚪ -0.02 | 비자는 이번 주 조용했고, 해외 지역 외부업체에서 발생한 소규모 정보유출(결제정보는 포함 안 됨)만 확인됐다 | 9 |
-| [MA](tickers/MA - Mastercard Incorporated.md) | 2026-11-28 | 🟢 +0.10 | 마스터카드는 홀리데이 매출이 늘어날 것이란 전망과 함께, 카드사를 압박하는 수수료 규제법안이 계속 상임위에 머물러 규제 부담도 줄었다 | 8 |
-| [AXP](tickers/AXP - American Express Company.md) | 2026-11-28 | ⚪ +0.04 | 아멕스는 조용했지만 10월 카드 연체율이 8월보다 개선되며 신용 우려를 다소 덜었다 | 8 |
-| [BRK-B](tickers/BRK-B - Berkshire Hathaway.md) | 2026-11-28 | ⚪ +0.01 | 버크셔는 3분기에 알파벳 매수를 멈추고 순매도로 돌아섰지만, 옥시켐·테일러모리슨 인수를 마무리하고 주택건설주 지분을 늘리는 선별적 투자는 이어갔다 | 8 |
+| [JPM](tickers/JPM - JPMorgan Chase and Co.md) | 2026-12-05 | ⚪ +0.03 | JP모건은 10년간 배당을 57% 늘리면서도 배당성향을 28%대로 낮게 유지해온 자본배분 규율이 재조명됐다 | 9 |
+| [BAC](tickers/BAC - Bank of America Corp.md) | 2026-12-05 | ⚪ -0.01 | 뱅크오브아메리카는 이번 주 고유 뉴스 없이 조용했고, 다음주 연준 회의를 앞둔 금리 경계감만 업종 전반에 깔렸다 | 8 |
+| [WFC](tickers/WFC - Wells Fargo and Company.md) | 2026-12-05 | ⚪ -0.01 | 웰스파고도 이번 주 고유 뉴스 없이 조용했고, 업종 공통의 금리 경계감만 이어졌다 | 4 |
+| [C](tickers/C - Citigroup Inc.md) | 2026-12-05 | ⚪ +0.03 | 씨티그룹은 AI 에이전트 비용절감을 근거로 한 신규 매수 커버리지(목표가 150달러)로 조명받았다 | 6 |
+| [GS](tickers/GS - The Goldman Sachs Group.md) | 2026-12-05 | ⚪ -0.04 | 골드만삭스는 모건스탠리가 목표가를 966달러로 크게 낮추며 AI 관련 금융 노출 우려가 부각됐다 | 5 |
+| [MS](tickers/MS - Morgan Stanley.md) | 2026-12-05 | ⚪ -0.01 | 모건스탠리는 고유 뉴스 없이 조용했고, 자사 리서치의 골드만삭스 목표가 하향 리포트만 두드러졌다 | 7 |
+| [V](tickers/V - Visa Inc.md) | 2026-12-05 | ⚪ -0.01 | 비자는 이번 주 조용했고, 경쟁사 마스터카드의 배당 인상·자사주매입 발표가 상대적으로 대비됐다 | 9 |
+| [MA](tickers/MA - Mastercard Incorporated.md) | 2026-12-05 | 🟢 +0.07 | 마스터카드가 분기배당을 15% 인상(주당 1달러)하고 160억달러 규모 신규 자사주매입을 승인했다 | 8 |
+| [AXP](tickers/AXP - American Express Company.md) | 2026-12-05 | ⚪ +0.00 | 아메리칸익스프레스는 이번 주 고유 뉴스 없이 조용했다 | 8 |
+| [BRK-B](tickers/BRK-B - Berkshire Hathaway.md) | 2026-12-05 | ⚪ +0.01 | 버크셔는 이번 주 고유 뉴스 없이 조용했지만, 막대한 현금이 높은 단기금리 환경에서 이자수익에 유리하다는 점은 변함없다 | 8 |
 
 ### 소비재
 
@@ -215,16 +215,16 @@ sources: []
 
 | Ticker | as_of | score | 핵심 한 줄 | open claims |
 |---|---|---|---|---|
-| [AMT](tickers/AMT - American Tower Corporation.md) | 2026-11-28 | ⚪ +0.01 | 아메리칸타워는 지난주 반영된 내용 외 새로운 소식이 없었고, 디시와의 분쟁 해결 절차만 계속 대기 중이다 | 8 |
-| [CCI](tickers/CCI - Crown Castle Inc.md) | 2026-11-28 | 🔴 -0.07 | 크라운캐슬은 디시와 아직 합의 논의도 시작하지 않았다고 확인되며, 경쟁사 아메리칸타워와의 격차가 더 벌어졌다 | 7 |
-| [PLD](tickers/PLD - Prologis, Inc.md) | 2026-11-28 | ⚪ +0.00 | 프로로지스는 세그로 인수 주주승인 이후 새로운 소식 없이 조용했고, 남은 법원·규제 승인만 진행 중이다 | 5 |
-| [EQIX](tickers/EQIX - Equinix, Inc.md) | 2026-11-28 | ⚪ +0.00 | 에퀴닉스는 3분기 실적 발표 이후 새로운 소식 없이 조용한 한 주를 보냈다 | 7 |
-| [DLR](tickers/DLR - Digital Realty Trust.md) | 2026-11-28 | ⚪ +0.00 | 디지털리얼티는 지분 확대 보도 이후 새로운 소식 없이 조용한 한 주를 보냈다 | 5 |
-| [O](tickers/O - Realty Income Corporation.md) | 2026-11-28 | ⚪ +0.00 | 리얼티인컴은 추수감사절 연휴로 새 소식이 없었고, 지난주의 배당 인상 흐름이 유지되고 있다 | 7 |
-| [SPG](tickers/SPG - Simon Property Group.md) | 2026-11-28 | ⚪ +0.00 | 사이먼프로퍼티는 새 소식이 없었지만, 경쟁사의 자산별 부실이 계속되며 우량자산 중심 전략의 우위가 재확인됐다 | 2 |
-| [WELL](tickers/WELL - Welltower Inc.md) | 2026-11-28 | ⚪ +0.00 | 웰타워는 새 소식 없이 조용했고, 주가는 52주 신고가에 가까운 수준을 유지하고 있다 | 3 |
-| [PSA](tickers/PSA - Public Storage.md) | 2026-11-28 | ⚪ +0.01 | 퍼블릭스토리지는 4분기 배당을 동결했지만, 경쟁사 대비 성장 속도는 여전히 뒤처진다 | 5 |
-| [VICI](tickers/VICI - VICI Properties Inc.md) | 2026-11-28 | 🔴 -0.05 | VICI는 최대 임차인 카이사스 인수가 주주승인을 받았지만 규제심사 연장으로 거래 종결이 내년 중반으로 미뤄졌다 | 7 |
+| [AMT](tickers/AMT - American Tower Corporation.md) | 2026-12-05 | ⚪ +0.00 | 아메리칸타워는 새로운 소식이 없었고, 디시와의 합의에 대한 FCC 승인 절차만 계속 대기 중이다 | 8 |
+| [CCI](tickers/CCI - Crown Castle Inc.md) | 2026-12-05 | ⚪ -0.02 | 크라운캐슬은 새로운 소식이 없었고, 디시와의 합의 논의 정체가 이어지며 아메리칸타워와의 격차도 그대로다 | 7 |
+| [PLD](tickers/PLD - Prologis, Inc.md) | 2026-12-05 | ⚪ -0.01 | 프로로지스는 새로운 소식 없이 조용했고, 세그로 인수 법원 승인 절차만 계속 지연되고 있다 | 5 |
+| [EQIX](tickers/EQIX - Equinix, Inc.md) | 2026-12-05 | ⚪ +0.03 | 에퀴닉스는 AI 데이터센터 붐의 수혜주로 재조명됐지만, 자체 실적·계약 소식은 없었다 | 7 |
+| [DLR](tickers/DLR - Digital Realty Trust.md) | 2026-12-05 | ⚪ +0.03 | 디지털리얼티도 'AI 임대인' 테마로 함께 재조명됐지만, 자체 실적·계약 소식은 없었다 | 5 |
+| [O](tickers/O - Realty Income Corporation.md) | 2026-12-05 | ⚪ -0.01 | 리얼티인컴 주가는 10월 이후 11% 넘게 올랐지만, 순이익 전망 하향과 자산손상 반영이라는 약점도 함께 안고 있다 | 7 |
+| [SPG](tickers/SPG - Simon Property Group.md) | 2026-12-05 | ⚪ -0.01 | 사이먼프로퍼티는 새 소식 없이 조용했다 | 2 |
+| [WELL](tickers/WELL - Welltower Inc.md) | 2026-12-05 | ⚪ +0.03 | 웰타워는 테크주 급락 속에서도 홀로 강세를 보이며 방어주 로테이션 수혜를 누렸다 | 3 |
+| [PSA](tickers/PSA - Public Storage.md) | 2026-12-05 | ⚪ -0.01 | 퍼블릭스토리지는 새 소식 없이 조용했다 | 5 |
+| [VICI](tickers/VICI - VICI Properties Inc.md) | 2026-12-05 | ⚪ -0.01 | VICI는 새 소식이 없었고, 카이사스-Fertitta 인수에 대한 FTC 심사가 여전히 진행 중이다 | 7 |
 
 ### 통신 / 미디어
 
